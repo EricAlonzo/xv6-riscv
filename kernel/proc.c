@@ -295,6 +295,7 @@ kfork(void)
 
   acquire(&wait_lock);
   np->parent = p;
+  np->trace = 0;
   release(&wait_lock);
 
   acquire(&np->lock);
