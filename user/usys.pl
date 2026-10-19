@@ -22,6 +22,7 @@ sub entry {
 }
 	
 entry("fork");
+entry("priority_fork");
 entry("exit");
 entry("wait");
 entry("pipe");
@@ -43,3 +44,4 @@ entry("sbrk");
 entry("pause");
 entry("uptime");
 entry("sync");
+entry("debug");

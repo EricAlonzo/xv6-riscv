@@ -27,6 +27,16 @@ sys_fork(void)
 {
   return kfork();
 }
+//Child with custom priority
+uint64
+sys_priority_fork(void)
+{
+  int priority;
+  argint(0, &priority);
+
+  return priority_fork(priority);
+}
+
 
 uint64
 sys_wait(void)
@@ -109,4 +119,15 @@ sys_uptime(void)
   xticks = ticks;
   release(&tickslock);
   return xticks;
+}
+
+//Debug SysC
+  uint64
+  sys_debug(void)
+  {
+    int enable;
+    
+    argint(0, &enable);
+ 
+    return set_debug_mode(enable);
 }

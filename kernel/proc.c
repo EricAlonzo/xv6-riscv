@@ -10,6 +10,18 @@ struct cpu cpus[NCPU];
 
 struct proc proc[NPROC];
 
+//Debugger Mode
+int mode = 0;
+int
+set_debug_mode(int enable)
+{
+  if(enable < 0 || enable > 1)
+	return -1;
+
+  mode = enable;
+  return 0;
+}
+
 struct proc *initproc;
 
 int nextpid = 1;
@@ -221,6 +233,10 @@ userinit(void)
   struct proc *p;
 
   p = allocproc();
+//Additional intialization
+  p->priority = 10;
+  p->num_epoch_slots = 0;
+
   initproc = p;
 
   p->cwd = namei("/");
@@ -256,7 +272,7 @@ growproc(int n)
 // Create a new process, copying the parent.
 // Sets up child kernel stack to return as if from fork() system call.
 int
-kfork(void)
+kfork_with_priority(int priority)
 {
   int i, pid;
   struct proc *np;
@@ -267,6 +283,10 @@ kfork(void)
     return -1;
   }
 
+  //Intializing schedule values
+  np->priority = priority;
+  np->num_epoch_slots = 0;
+  
   // Copy user memory from parent to child.
   if (uvmcopy(p->pagetable, np->pagetable, p->sz) < 0) {
     freeproc(np);
@@ -303,6 +323,23 @@ kfork(void)
 
   return pid;
 }
+
+//default prio : 10
+int 
+kfork(void)
+  {
+    return kfork_with_priority(10);
+  }
+
+//forks with custom prios
+int
+priority_fork(int priority)
+  {
+    if(priority < 0 || priority > 19)
+    return -1;
+
+    return kfork_with_priority(priority);
+  }
 
 // Pass p's abandoned children to init.
 // Caller must hold wait_lock.

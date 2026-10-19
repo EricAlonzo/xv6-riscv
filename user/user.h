@@ -4,6 +4,7 @@ struct stat;
 
 // system calls
 int fork(void);
+int priority_fork(int);
 int exit(int) __attribute__((noreturn));
 int wait(int *);
 int pipe(int *);
@@ -25,6 +26,7 @@ char *sys_sbrk(int, int);
 int pause(int);
 int uptime(void);
 int sync(void);
+int debug(int);
 
 // ulib.c
 int stat(const char *, struct stat *);
