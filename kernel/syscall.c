@@ -105,6 +105,7 @@ extern uint64 sys_mkdir(void);
 extern uint64 sys_close(void);
 extern uint64 sys_sync(void);
 extern uint64 sys_debug(void);
+extern uint64 sys_console_print(void);
 
 // An array mapping syscall numbers from syscall.h
 // to the function that handles the system call.
@@ -134,6 +135,8 @@ static uint64 (*syscalls[])(void) = {
   [SYS_sync]    = sys_sync,
   [SYS_debug]   = sys_debug,
   [SYS_priority_fork] = sys_priority_fork,
+
+[SYS_console_print] = sys_console_print,
   // clang-format on
 };
 

@@ -131,3 +131,19 @@ sys_uptime(void)
  
     return set_debug_mode(enable);
 }
+// Print a user message using the kernel printing lock.
+uint64
+sys_console_print(void)
+{
+  char buf[256];
+
+  // Safely copy the message from user space.
+  if (argstr(0, buf, sizeof(buf)) < 0) {
+    return -1;
+  }
+
+  // Use the same printing mechanism as scheduler().
+  printk("%s", buf);
+
+  return 0;
+}

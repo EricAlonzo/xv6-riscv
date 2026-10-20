@@ -23,4 +23,4 @@
 #define SYS_sync   22
 #define SYS_debug  23
 #define SYS_priority_fork 24
-
+#define SYS_console_print 25

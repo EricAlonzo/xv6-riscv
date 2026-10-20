@@ -6,6 +6,7 @@
 #include "proc.h"
 #include "defs.h"
 
+
 struct cpu cpus[NCPU];
 
 struct proc proc[NPROC];
@@ -136,7 +137,9 @@ allocproc(void)
 found:
   p->pid = allocpid();
   p->state = USED;
-
+// Initialize default scheduling values.
+  p->priority = 10;
+  p->num_epoch_slots = 0;
   // Allocate a trapframe page.
   if ((p->trapframe = (struct trapframe *)kalloc()) == 0) {
     freeproc(p);
@@ -179,6 +182,9 @@ freeproc(struct proc *p)
   p->chan = 0;
   p->killed = 0;
   p->xstate = 0;
+  // Reset scheduling values when the process is freed.
+  p->priority = 10;
+  p->num_epoch_slots = 0;
   p->state = UNUSED;
 }
 
@@ -286,7 +292,7 @@ kfork_with_priority(int priority)
   //Intializing schedule values
   np->priority = priority;
   np->num_epoch_slots = 0;
-  
+
   // Copy user memory from parent to child.
   if (uvmcopy(p->pagetable, np->pagetable, p->sz) < 0) {
     freeproc(np);
@@ -325,7 +331,7 @@ kfork_with_priority(int priority)
 }
 
 //default prio : 10
-int 
+int
 kfork(void)
   {
     return kfork_with_priority(10);
@@ -467,6 +473,7 @@ scheduler(void)
 {
   struct proc *p;
   struct cpu *c = mycpu();
+  int epoch = 0;
 
   c->proc = 0;
   for (;;) {
@@ -477,30 +484,88 @@ scheduler(void)
     // and wfi.
     intr_on();
     intr_off();
+  // Counts and display scheduling epochs
 
-    int found = 0;
+//total weight of processess
+int total_weight = 0;
     for (p = proc; p < &proc[NPROC]; p++) {
       acquire(&p->lock);
-      if (p->state == RUNNABLE) {
-        // Switch to chosen process.  It is the process's job
-        // to release its lock and then reacquire it
-        // before jumping back to us.
+
+    if (p->state == RUNNABLE) {
+      total_weight += (20 - p->priority);
+     }
+
+     release(&p->lock);
+  }
+if(mode == 1 && total_weight > 0) {
+    epoch ++;
+     printk("\n======================Epoch #%d==========================\n",
+        epoch);
+   }
+
+
+//Calculate CPU slot for each process
+for (p = proc; p < &proc[NPROC]; p++) {
+      acquire(&p->lock);
+ if (p->state == RUNNABLE && total_weight > 0) {
+   p->num_epoch_slots =
+      (40 * (20 - p->priority)) / total_weight;
+  } else {
+     p->num_epoch_slots = 0;
+  }
+
+ release(&p->lock);
+}
+
+
+//Run proccesses based on their # of slots
+    for (p = proc; p < &proc[NPROC]; p++) {
+      acquire(&p->lock);
+
+     int slots = p->num_epoch_slots;
+    if (mode == 1 && p->state == RUNNABLE && slots > 0) {
+  printk("Process: %s\n", p->name);
+  printk("PID: %d\n", p->pid);
+  printk("Priority: %d\n", p->priority);
+  printk("Num Slots: %d\n\n", slots);
+}
+    for (int i = 0; i < slots; i++) {
+      if (p->state != RUNNABLE) {
+	break;
+       }
+//Switch to selected process
+
         p->state = RUNNING;
         c->proc = p;
+//Print scheduling for when debugging ON
+       if (mode == 1) {
+  printk("Running process %s with PID %d and priority %d for %d/%d slots\n",
+         p->name, p->pid, p->priority, i + 1, slots);
+}
         swtch(&c->context, &p->context);
-
-        // Don't re-enable interrupts on release.
+// Rester interrupt state after return
         mycpu()->intena = 0;
-
-        // Process is done running for now.
-        // It should have changed its p->state before coming back.
+//Process returns to scheduler
         c->proc = 0;
-        found = 1;
+
       }
+
       release(&p->lock);
     }
-    if (found == 0) {
-      // nothing to run; stop running on this core until an interrupt.
+   // Checks for any existing runnable process
+  int runnable_exists = 0;
+
+  for (p = proc; p < &proc[NPROC]; p++) {
+    acquire(&p->lock);
+
+    if(p->state == RUNNABLE) {
+     runnable_exists = 1;
+    }
+
+    release(&p->lock);
+    }
+//sleep when no processes left
+    if (runnable_exists  == 0) {
       asm volatile("wfi");
     }
   }

@@ -27,7 +27,8 @@ int pause(int);
 int uptime(void);
 int sync(void);
 int debug(int);
-
+int priority_fork(int);
+int console_print(const char *);
 // ulib.c
 int stat(const char *, struct stat *);
 char *strcpy(char *, const char *);
