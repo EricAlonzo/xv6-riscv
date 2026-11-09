@@ -1,3 +1,5 @@
+
+
 #include "param.h"
 #include "types.h"
 #include "memlayout.h"
@@ -281,6 +283,29 @@ freewalk(pagetable_t pagetable)
 
 // Free user memory pages,
 // then free page-table pages.
+
+//Recursive count frames mapped by a proccess's page table
+int
+countframes(pagetable_t pagetable)
+{
+  int count = 0;
+
+  for (int i = 0; i < 512; i++) {
+    pte_t pte = pagetable[i];
+
+    if (pte & PTE_V) {
+      if ((pte & (PTE_R | PTE_W | PTE_X)) == 0) {
+        uint64 child = PTE2PA(pte);
+        count += countframes((pagetable_t)child);
+      } else {
+        count++;
+      }
+    }
+  }
+
+  return count;
+}
+
 void
 uvmfree(pagetable_t pagetable, uint64 sz)
 {
@@ -290,6 +315,7 @@ uvmfree(pagetable_t pagetable, uint64 sz)
 }
 
 // Given a parent process's page table, copy
+
 // its memory into a child's page table.
 // Copies both the page table and the
 // physical memory.

@@ -44,3 +44,4 @@ entry("pause");
 entry("uptime");
 entry("syscalltrace");
 entry("sync");
+entry("trackframes");

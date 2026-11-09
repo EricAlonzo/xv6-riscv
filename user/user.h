@@ -26,7 +26,7 @@ int pause(int);
 int uptime(void);
 int syscalltrace(int);
 int sync(void);
-
+int trackframes(void);
 
 // ulib.c
 int stat(const char *, struct stat *);

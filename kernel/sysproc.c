@@ -121,4 +121,11 @@ int n;
 	return myproc()->trace;
 }
 
+//system call header
+uint64
+sys_trackframes(void)
+{
+ struct proc *p = myproc();
+ return countframes(p->pagetable);
+}
 
