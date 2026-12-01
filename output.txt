@@ -1,0 +1,3201 @@
+CS 370 Project 5 - Tea Enthusiast Problem - Solved by Eric Alonzo
+
+[0;31mSupplier of white tea leaf initialized with 4 pouches
+[0m[0;31mSupplier of green tea leaf initialized with 4 pouches
+[0m[0;31mSupplier of oolong initialized with 4 pouches
+[0m[0;31mSupplier of chamomile initialized with 4 pouches
+[0m[0;31mSupplier of peppermint oil initialized with 4 pouches
+[0m[0;31mSupplier of hibiscus initialized with 4 pouches
+[0m[0;31mSupplier of puffed rice initialized with 4 pouches
+[0m[0;31mSupplier of spice initialized with 4 pouches
+[0m[0;31mSupplier of dried berries initialized with 4 pouches
+[0m[0;92mEnthusiast 1 recipe 1/25: white tea leaf, green tea leaf, peppermint oil, spice[0m
+[0;92mEnthusiast 1 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 1 took green tea leaf (3 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 1 took spice (3 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 1/25
+[0m[0;92mEnthusiast 2 recipe 1/21: oolong, green tea leaf, puffed rice, chamomile, dried berries[0m
+[0;92mEnthusiast 2 took oolong (3 remaining)
+[0m[0;92mEnthusiast 2 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 2 took dried berries (3 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 1/21
+[0m[0;92mEnthusiast 3 recipe 1/17: oolong, chamomile, puffed rice[0m
+[0;92mEnthusiast 3 took oolong (2 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 1/17
+[0m[0;92mEnthusiast 4 recipe 1/22: white tea leaf, hibiscus, dried berries[0m
+[0;92mEnthusiast 4 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 4 took dried berries (2 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 1/22
+[0m[0;92mEnthusiast 5 recipe 1/17: green tea leaf, white tea leaf, spice, peppermint oil, chamomile[0m
+[0;92mEnthusiast 5 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 5 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 5 took spice (2 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 5 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 1/17
+[0m[0;92mEnthusiast 6 recipe 1/25: green tea leaf, oolong, dried berries, spice, chamomile[0m
+[0;92mEnthusiast 6 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took oolong (1 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 6 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 1/25
+[0m[0;92mEnthusiast 1 recipe 2/25: green tea leaf, white tea leaf, dried berries, chamomile, spice, puffed rice[0m
+[0;92mEnthusiast 1 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 1 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 1 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 1 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 7 recipe 1/18: white tea leaf, green tea leaf, spice, puffed rice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 7 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 7 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 7 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 7 took spice (0 remaining)
+[0m[0;92mEnthusiast 7 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 7 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 7 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 1/18
+[0m[0;92mEnthusiast 1 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 1 waiting for spice
+[0m[0;92mEnthusiast 8 recipe 1/24: green tea leaf, oolong, chamomile, puffed rice, dried berries[0m
+[0;92mEnthusiast 8 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took oolong (0 remaining)
+[0m[0;92mEnthusiast 8 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 8 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 1/24
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 1 took spice (3 remaining)
+[0m[0;92mEnthusiast 1 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 1 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 2/25
+[0m[0;92mEnthusiast 9 recipe 1/25: oolong, spice, dried berries, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 9 waiting for oolong
+[0m[0;92mEnthusiast 2 recipe 2/21: green tea leaf, hibiscus, puffed rice, spice, chamomile[0m
+[0;92mEnthusiast 2 waiting for green tea leaf
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 9 took oolong (9 remaining)
+[0m[0;92mEnthusiast 9 took spice (2 remaining)
+[0m[0;92mEnthusiast 9 waiting for dried berries
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 2 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 2 took spice (1 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 2/21
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 9 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 1/25
+[0m[0;92mEnthusiast 3 recipe 2/17: white tea leaf, hibiscus, peppermint oil, puffed rice, chamomile[0m
+[0;92mEnthusiast 3 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 3 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 3 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 3 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 2/17
+[0m[0;92mEnthusiast 10 recipe 1/17: oolong, peppermint oil, spice[0m
+[0;92mEnthusiast 10 took oolong (8 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 10 took spice (0 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 1/17
+[0m[0;92mEnthusiast 6 recipe 2/25: green tea leaf, oolong, chamomile, puffed rice, peppermint oil, hibiscus[0m
+[0;92mEnthusiast 6 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 6 took oolong (7 remaining)
+[0m[0;92mEnthusiast 6 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 6 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 6 waiting for hibiscus
+[0m[0;92mEnthusiast 8 recipe 2/24: oolong, green tea leaf, puffed rice, dried berries, peppermint oil, spice[0m
+[0;92mEnthusiast 8 took oolong (6 remaining)
+[0m[0;92mEnthusiast 8 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 8 took dried berries (0 remaining)
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 6 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 2/25
+[0m[0;92mEnthusiast 8 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 8 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 8 took spice (3 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 2/24
+[0m[0;92mEnthusiast 11 recipe 1/25: green tea leaf, oolong, spice[0m
+[0;92mEnthusiast 11 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 11 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 11 took oolong (5 remaining)
+[0m[0;92mEnthusiast 11 took spice (2 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 1/25
+[0m[0;92mEnthusiast 8 recipe 3/24: oolong, green tea leaf, hibiscus, puffed rice, spice, peppermint oil[0m
+[0;92mEnthusiast 8 took oolong (4 remaining)
+[0m[0;92mEnthusiast 8 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 8 took spice (1 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 3/24
+[0m[0;92mEnthusiast 12 recipe 1/16: white tea leaf, oolong, puffed rice, dried berries, spice, chamomile[0m
+[0;92mEnthusiast 12 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 12 took oolong (3 remaining)
+[0m[0;92mEnthusiast 12 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 12 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 12 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 12 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 12 took spice (0 remaining)
+[0m[0;92mEnthusiast 12 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 1/16
+[0m[0;92mEnthusiast 4 recipe 2/22: oolong, hibiscus[0m
+[0;92mEnthusiast 4 took oolong (2 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 2/22
+[0m[0;92mEnthusiast 3 recipe 3/17: oolong, hibiscus[0m
+[0;92mEnthusiast 3 took oolong (1 remaining)
+[0m[0;92mEnthusiast 3 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 3/17
+[0m[0;92mEnthusiast 13 recipe 1/18: oolong, dried berries, peppermint oil[0m
+[0;92mEnthusiast 13 took oolong (0 remaining)
+[0m[0;92mEnthusiast 13 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 1/18
+[0m[0;92mEnthusiast 7 recipe 2/18: green tea leaf, peppermint oil, spice, dried berries, chamomile[0m
+[0;92mEnthusiast 7 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 7 waiting for spice
+[0m[0;92mEnthusiast 14 recipe 1/16: oolong, puffed rice, spice, hibiscus[0m
+[0;92mEnthusiast 14 waiting for oolong
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 6 recipe 3/25: white tea leaf, oolong, spice, hibiscus[0m
+[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 6 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 14 took oolong (9 remaining)
+[0m[0;92mEnthusiast 14 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 7 took spice (3 remaining)
+[0m[0;92mEnthusiast 7 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 6 took oolong (8 remaining)
+[0m[0;92mEnthusiast 6 took spice (2 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 3/25
+[0m[0;92mEnthusiast 7 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 7 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 7 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 2/18
+[0m[0;92mEnthusiast 15 recipe 1/19: oolong, green tea leaf, puffed rice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 15 took oolong (7 remaining)
+[0m[0;92mEnthusiast 15 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 14 took spice (1 remaining)
+[0m[0;92mEnthusiast 14 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 1/16
+[0m[0;92mEnthusiast 15 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 15 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 15 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 15 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 1/19
+[0m[0;92mEnthusiast 2 recipe 3/21: oolong, white tea leaf, peppermint oil, hibiscus, spice[0m
+[0;92mEnthusiast 2 took oolong (6 remaining)
+[0m[0;92mEnthusiast 2 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 2 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 2 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 2 took spice (0 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 3/21
+[0m[0;92mEnthusiast 16 recipe 1/22: green tea leaf, white tea leaf, hibiscus, spice, dried berries[0m
+[0;92mEnthusiast 16 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 16 waiting for spice
+[0m[0;92mEnthusiast 17 recipe 1/23: white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 17 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 1/23
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 16 took spice (3 remaining)
+[0m[0;92mEnthusiast 16 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 16 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 1/22
+[0m[0;92mEnthusiast 10 recipe 2/17: oolong, green tea leaf, hibiscus, dried berries[0m
+[0;92mEnthusiast 10 took oolong (5 remaining)
+[0m[0;92mEnthusiast 10 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 10 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 10 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 2/17
+[0m[0;92mEnthusiast 18 recipe 1/22: white tea leaf, dried berries[0m
+[0;92mEnthusiast 18 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 12 recipe 2/16: white tea leaf, oolong, dried berries, chamomile, hibiscus[0m
+[0;92mEnthusiast 18 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 18 waiting for dried berries
+[0m[0;92mEnthusiast 12 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 12 took oolong (4 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 7 recipe 3/18: oolong, white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 7 took oolong (3 remaining)
+[0m[0;92mEnthusiast 7 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 3/18
+[0m[0;92mEnthusiast 5 recipe 2/17: white tea leaf, puffed rice, chamomile, peppermint oil, spice[0m
+[0;92mEnthusiast 18 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 1/22
+[0m[0;92mEnthusiast 5 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 5 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 5 took spice (2 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 2/17
+[0m[0;92mEnthusiast 1 recipe 3/25: green tea leaf, spice, puffed rice, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 1 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 1 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took spice (1 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 1 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 11 recipe 2/25: oolong, chamomile[0m
+[0;92mEnthusiast 11 took oolong (2 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 2/25
+[0m[0;92mEnthusiast 12 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 12 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 3/25
+[0m[0;92mEnthusiast 3 recipe 4/17: oolong, dried berries, spice, puffed rice, peppermint oil[0m
+[0;92mEnthusiast 3 took oolong (1 remaining)
+[0m[0;92mEnthusiast 3 waiting for dried berries
+[0m[0;92mEnthusiast 12 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 2/16
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 3 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 3 took spice (0 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 3 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 4/17
+[0m[0;92mEnthusiast 4 recipe 3/22: oolong, puffed rice, chamomile[0m
+[0;92mEnthusiast 4 took oolong (0 remaining)
+[0m[0;92mEnthusiast 4 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 4 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 3/22
+[0m[0;92mEnthusiast 9 recipe 2/25: white tea leaf, green tea leaf, chamomile[0m
+[0;92mEnthusiast 9 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 9 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 2/25
+[0m[0;92mEnthusiast 8 recipe 4/24: green tea leaf, puffed rice, chamomile[0m
+[0;92mEnthusiast 8 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 8 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 8 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 4/24
+[0m[0;92mEnthusiast 6 recipe 4/25: oolong, dried berries, hibiscus, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 6 waiting for oolong
+[0m[0;92mEnthusiast 17 recipe 2/23: green tea leaf, hibiscus[0m
+[0;92mEnthusiast 17 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 6 took oolong (9 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 6 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 4/25
+[0m[0;92mEnthusiast 10 recipe 3/17: oolong, white tea leaf, peppermint oil, hibiscus, spice[0m
+[0;92mEnthusiast 10 took oolong (8 remaining)
+[0m[0;92mEnthusiast 10 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 10 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 10 waiting for spice
+[0m[0;92mEnthusiast 17 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 2/23
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 10 took spice (3 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 3/17
+[0m[0;92mEnthusiast 3 recipe 5/17: white tea leaf, dried berries, spice, chamomile, peppermint oil[0m
+[0;92mEnthusiast 3 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 3 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 3 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 3 took spice (2 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 3 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 3 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 5/17
+[0m[0;92mEnthusiast 17 recipe 3/23: oolong, green tea leaf, hibiscus[0m
+[0;92mEnthusiast 17 took oolong (7 remaining)
+[0m[0;92mEnthusiast 17 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 3/23
+[0m[0;92mEnthusiast 16 recipe 2/22: green tea leaf, white tea leaf, dried berries[0m
+[0;92mEnthusiast 16 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 16 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 16 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 16 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 2/22
+[0m[0;92mEnthusiast 15 recipe 2/19: green tea leaf, dried berries, puffed rice[0m
+[0;92mEnthusiast 15 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 15 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 15 waiting for dried berries
+[0m[0;92mEnthusiast 7 recipe 4/18: white tea leaf, green tea leaf, peppermint oil, chamomile, hibiscus, spice[0m
+[0;92mEnthusiast 7 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 7 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 7 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 7 took spice (1 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 4/18
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 14 recipe 2/16: white tea leaf, chamomile, peppermint oil, spice, puffed rice[0m
+[0;92mEnthusiast 14 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 14 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 14 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 14 took spice (0 remaining)
+[0m[0;92mEnthusiast 14 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 2/16
+[0m[0;92mEnthusiast 15 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 15 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 2/19
+[0m[0;92mEnthusiast 13 recipe 2/18: white tea leaf, puffed rice, peppermint oil, hibiscus, spice[0m
+[0;92mEnthusiast 13 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 13 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 13 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 13 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 13 took spice (3 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 2/18
+[0m[0;92mEnthusiast 10 recipe 4/17: oolong, dried berries[0m
+[0;92mEnthusiast 10 took oolong (6 remaining)
+[0m[0;92mEnthusiast 10 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 4/17
+[0m[0;92mEnthusiast 2 recipe 4/21: green tea leaf, dried berries, peppermint oil, puffed rice, spice[0m
+[0;92mEnthusiast 2 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;92mEnthusiast 4 recipe 4/22: oolong, hibiscus, chamomile, puffed rice, spice[0m
+[0;92mEnthusiast 4 took oolong (5 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 4 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 4 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 4 took spice (2 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 4/22
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 5 recipe 3/17: green tea leaf, white tea leaf, puffed rice, peppermint oil, hibiscus[0m
+[0;92mEnthusiast 5 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 2 took spice (1 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 4/21
+[0m[0;92mEnthusiast 5 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 5 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 5 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 5 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 3/17
+[0m[0;92mEnthusiast 11 recipe 3/25: white tea leaf, peppermint oil, chamomile[0m
+[0;92mEnthusiast 11 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 3/25
+[0m[0;92mEnthusiast 2 recipe 5/21: oolong, white tea leaf, chamomile[0m
+[0;92mEnthusiast 2 took oolong (4 remaining)
+[0m[0;92mEnthusiast 2 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 2 waiting for chamomile
+[0m[0;92mEnthusiast 9 recipe 3/25: oolong, white tea leaf, dried berries[0m
+[0;92mEnthusiast 9 took oolong (3 remaining)
+[0m[0;92mEnthusiast 9 waiting for white tea leaf
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 2 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 5/21
+[0m[0;92mEnthusiast 18 recipe 2/22: oolong, green tea leaf, puffed rice[0m
+[0;92mEnthusiast 18 took oolong (2 remaining)
+[0m[0;92mEnthusiast 18 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 18 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 2/22
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 9 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 9 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 3/25
+[0m[0;92mEnthusiast 9 recipe 4/25: green tea leaf, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 9 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 9 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 9 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 4/25
+[0m[0;92mEnthusiast 12 recipe 3/16: oolong, dried berries, puffed rice, hibiscus, chamomile[0m
+[0;92mEnthusiast 12 took oolong (1 remaining)
+[0m[0;92mEnthusiast 12 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 3 recipe 6/17: green tea leaf, puffed rice[0m
+[0;92mEnthusiast 3 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 12 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 12 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 12 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 3/16
+[0m[0;92mEnthusiast 3 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 3 waiting for puffed rice
+[0m[0;92mEnthusiast 5 recipe 4/17: green tea leaf, hibiscus[0m
+[0;92mEnthusiast 5 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 5 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 4/17
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 1 recipe 4/25: oolong, peppermint oil, spice, dried berries, puffed rice[0m
+[0;92mEnthusiast 1 took oolong (0 remaining)
+[0m[0;92mEnthusiast 1 waiting for peppermint oil
+[0m[0;92mEnthusiast 3 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 6/17
+[0m[0;92mEnthusiast 8 recipe 5/24: oolong, dried berries, peppermint oil, hibiscus, spice[0m
+[0;92mEnthusiast 8 waiting for oolong
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 8 took oolong (9 remaining)
+[0m[0;92mEnthusiast 8 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 1 took spice (0 remaining)
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;92mEnthusiast 13 recipe 3/18: oolong, white tea leaf, chamomile, spice[0m
+[0;92mEnthusiast 13 took oolong (8 remaining)
+[0m[0;92mEnthusiast 13 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 13 waiting for spice
+[0m[0;92mEnthusiast 8 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (5 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 13 took spice (3 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 3/18
+[0m[0;92mEnthusiast 8 took spice (2 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 5/24
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 4/25
+[0m[0;92mEnthusiast 5 recipe 5/17: green tea leaf, white tea leaf, spice, chamomile, puffed rice[0m
+[0;92mEnthusiast 5 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 5 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 5 took spice (1 remaining)
+[0m[0;92mEnthusiast 5 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 5/17
+[0m[0;92mEnthusiast 6 recipe 5/25: oolong, white tea leaf, hibiscus, puffed rice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 6 took oolong (7 remaining)
+[0m[0;92mEnthusiast 6 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 6 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 5/25
+[0m[0;92mEnthusiast 11 recipe 4/25: green tea leaf, oolong, spice, dried berries[0m
+[0;92mEnthusiast 11 waiting for green tea leaf
+[0m[0;92mEnthusiast 15 recipe 3/19: green tea leaf, oolong, chamomile[0m
+[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 17 recipe 4/23: green tea leaf, white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 11 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 11 took oolong (6 remaining)
+[0m[0;92mEnthusiast 11 took spice (0 remaining)
+[0m[0;92mEnthusiast 11 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 15 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 15 took oolong (5 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 3/19
+[0m[0;92mEnthusiast 2 recipe 6/21: oolong, green tea leaf, chamomile, hibiscus, puffed rice[0m
+[0;92mEnthusiast 2 took oolong (4 remaining)
+[0m[0;92mEnthusiast 2 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 6/21
+[0m[0;92mEnthusiast 11 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 4/25
+[0m[0;92mEnthusiast 17 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 16 recipe 3/22: oolong, white tea leaf, puffed rice[0m
+[0;92mEnthusiast 16 took oolong (3 remaining)
+[0m[0;92mEnthusiast 16 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 16 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 3/22
+[0m[0;92mEnthusiast 4 recipe 5/22: green tea leaf, puffed rice, peppermint oil, chamomile[0m
+[0;92mEnthusiast 17 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 17 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 4 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 4/23
+[0m[0;92mEnthusiast 4 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 4 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 4 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 4 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 4 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 5/22
+[0m[0;92mEnthusiast 2 recipe 7/21: green tea leaf, oolong, spice, hibiscus, chamomile, puffed rice[0m
+[0;92mEnthusiast 2 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 2 took oolong (2 remaining)
+[0m[0;92mEnthusiast 2 waiting for spice
+[0m[0;92mEnthusiast 1 recipe 5/25: white tea leaf, chamomile, hibiscus[0m
+[0;92mEnthusiast 1 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 1 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 5/25
+[0m[0;92mEnthusiast 7 recipe 5/18: white tea leaf, oolong, chamomile, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 7 waiting for white tea leaf
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 14 recipe 3/16: white tea leaf, oolong, spice, hibiscus, chamomile, dried berries[0m
+[0;92mEnthusiast 2 took spice (3 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 7/21
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 7 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 14 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 14 took oolong (1 remaining)
+[0m[0;92mEnthusiast 14 took spice (2 remaining)
+[0m[0;92mEnthusiast 14 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 14 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 14 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 3/16
+[0m[0;92mEnthusiast 7 took oolong (0 remaining)
+[0m[0;92mEnthusiast 7 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 7 waiting for hibiscus
+[0m[0;92mEnthusiast 3 recipe 7/17: green tea leaf, oolong, hibiscus, puffed rice, dried berries, chamomile[0m
+[0;92mEnthusiast 3 waiting for green tea leaf
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 7 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 5/18
+[0m[0;92mEnthusiast 2 recipe 8/21: white tea leaf, peppermint oil, dried berries, hibiscus, chamomile[0m
+[0;92mEnthusiast 2 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 2 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 13 recipe 4/18: green tea leaf, spice, chamomile, hibiscus[0m
+[0;92mEnthusiast 18 recipe 3/22: oolong, white tea leaf, hibiscus, dried berries, puffed rice[0m
+[0;92mEnthusiast 18 waiting for oolong
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 3 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 8/21
+[0m[0;92mEnthusiast 13 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 13 took spice (1 remaining)
+[0m[0;92mEnthusiast 13 waiting for chamomile
+[0m[0;92mEnthusiast 18 took oolong (9 remaining)
+[0m[0;92mEnthusiast 18 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 18 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 18 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 3/22
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 3 took oolong (8 remaining)
+[0m[0;92mEnthusiast 3 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 3 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 13 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 13 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 4/18
+[0m[0;92mEnthusiast 3 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 7/17
+[0m[0;92mEnthusiast 8 recipe 6/24: white tea leaf, hibiscus, puffed rice[0m
+[0;92mEnthusiast 8 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 6/24
+[0m[0;92mEnthusiast 1 recipe 6/25: oolong, green tea leaf, dried berries[0m
+[0;92mEnthusiast 1 took oolong (7 remaining)
+[0m[0;92mEnthusiast 1 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 1 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 6/25
+[0m[0;92mEnthusiast 10 recipe 5/17: oolong, white tea leaf, peppermint oil, dried berries, puffed rice[0m
+[0;92mEnthusiast 10 took oolong (6 remaining)
+[0m[0;92mEnthusiast 10 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 10 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 10 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 10 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 5/17
+[0m[0;92mEnthusiast 8 recipe 7/24: green tea leaf, chamomile, puffed rice, peppermint oil, spice[0m
+[0;92mEnthusiast 8 waiting for green tea leaf
+[0m[0;92mEnthusiast 4 recipe 6/22: white tea leaf, peppermint oil, hibiscus, dried berries[0m
+[0;92mEnthusiast 4 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 4 waiting for peppermint oil
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 13 recipe 5/18: oolong, chamomile, puffed rice[0m
+[0;92mEnthusiast 13 took oolong (5 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 13 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 8 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 13 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 5/18
+[0m[0;92mEnthusiast 12 recipe 4/16: green tea leaf, oolong, peppermint oil[0m
+[0;92mEnthusiast 12 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 12 took oolong (4 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 4 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 4 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 6/22
+[0m[0;92mEnthusiast 7 recipe 6/18: green tea leaf, hibiscus, dried berries, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 7 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 7 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 1 recipe 7/25: oolong, puffed rice, peppermint oil[0m
+[0;92mEnthusiast 1 took oolong (3 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 7/25
+[0m[0;92mEnthusiast 17 recipe 5/23: white tea leaf, puffed rice[0m
+[0;92mEnthusiast 17 waiting for white tea leaf
+[0m[0;92mEnthusiast 12 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 4/16
+[0m[0;92mEnthusiast 8 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 8 took spice (0 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 7/24
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 17 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 17 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 5/23
+[0m[0;92mEnthusiast 7 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 7 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 6/18
+[0m[0;92mEnthusiast 3 recipe 8/17: oolong, chamomile, peppermint oil, dried berries[0m
+[0;92mEnthusiast 3 took oolong (2 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 3 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 3 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 8/17
+[0m[0;92mEnthusiast 9 recipe 5/25: oolong, dried berries, hibiscus, spice[0m
+[0;92mEnthusiast 9 took oolong (1 remaining)
+[0m[0;92mEnthusiast 9 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 9 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 9 took spice (3 remaining)
+[0m[0;92mEnthusiast 14 recipe 4/16: white tea leaf, oolong, dried berries[0m
+[0;92mEnthusiast 14 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 14 took oolong (0 remaining)
+[0m[0;92mEnthusiast 14 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 4/16
+[0m[0;92mEnthusiast 9 prepared tea 5/25
+[0m[0;92mEnthusiast 13 recipe 6/18: white tea leaf, oolong, chamomile, spice[0m
+[0;92mEnthusiast 13 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 13 waiting for oolong
+[0m[0;92mEnthusiast 5 recipe 6/17: green tea leaf, white tea leaf, puffed rice, hibiscus, chamomile[0m
+[0;92mEnthusiast 5 waiting for green tea leaf
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 13 took oolong (9 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 13 took spice (2 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 6/18
+[0m[0;92mEnthusiast 5 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 5 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 5 waiting for hibiscus
+[0m[0;92mEnthusiast 11 recipe 5/25: oolong, puffed rice[0m
+[0;92mEnthusiast 11 took oolong (8 remaining)
+[0m[0;92mEnthusiast 11 waiting for puffed rice
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 5 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 5 waiting for chamomile
+[0m[0;92mEnthusiast 11 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 5/25
+[0m[0;92mEnthusiast 2 recipe 9/21: white tea leaf, green tea leaf, puffed rice, hibiscus, spice, dried berries[0m
+[0;92mEnthusiast 2 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 2 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 2 took spice (1 remaining)
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 9/21
+[0m[0;92mEnthusiast 16 recipe 4/22: green tea leaf, white tea leaf, dried berries, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 16 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 16 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 16 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 4/22
+[0m[0;92mEnthusiast 4 recipe 7/22: green tea leaf, white tea leaf, dried berries, peppermint oil[0m
+[0;92mEnthusiast 4 waiting for green tea leaf
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 15 recipe 4/19: green tea leaf, chamomile, peppermint oil, dried berries, spice[0m
+[0;92mEnthusiast 5 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 6/17
+[0m[0;92mEnthusiast 6 recipe 6/25: green tea leaf, hibiscus, spice[0m
+[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 4 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 4 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 4 waiting for dried berries
+[0m[0;92mEnthusiast 15 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 15 took peppermint oil (0 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 14 recipe 5/16: white tea leaf, green tea leaf, chamomile, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 14 waiting for white tea leaf
+[0m[0;92mEnthusiast 6 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 6 took spice (0 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 6/25
+[0m[0;92mEnthusiast 4 took dried berries (1 remaining)
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 4 waiting for peppermint oil
+[0m[0;92mEnthusiast 15 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 15 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 14 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 14 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 15 took spice (3 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 4/19
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 14 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 14 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 18 recipe 4/22: white tea leaf, peppermint oil, puffed rice, spice[0m
+[0;92mEnthusiast 18 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 4 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 7/22
+[0m[0;92mEnthusiast 14 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 14 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 5/16
+[0m[0;92mEnthusiast 2 recipe 10/21: green tea leaf, white tea leaf, spice, dried berries, chamomile[0m
+[0;92mEnthusiast 2 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 2 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 2 took spice (2 remaining)
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;92mEnthusiast 18 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 18 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 18 took spice (1 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 4/22
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 10/21
+[0m[0;92mEnthusiast 4 recipe 8/22: green tea leaf, oolong, puffed rice, hibiscus, dried berries[0m
+[0;92mEnthusiast 4 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 4 took oolong (7 remaining)
+[0m[0;92mEnthusiast 4 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 4 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 8/22
+[0m[0;92mEnthusiast 11 recipe 6/25: oolong, hibiscus, puffed rice, chamomile, spice[0m
+[0;92mEnthusiast 11 took oolong (6 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 11 took spice (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 6/25
+[0m[0;92mEnthusiast 8 recipe 8/24: green tea leaf, oolong, peppermint oil, puffed rice, dried berries, chamomile[0m
+[0;92mEnthusiast 8 waiting for green tea leaf
+[0m[0;92mEnthusiast 12 recipe 5/16: white tea leaf, dried berries, peppermint oil, puffed rice, hibiscus[0m
+[0;92mEnthusiast 12 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 12 waiting for dried berries
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 8 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 took oolong (5 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 8 waiting for puffed rice
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 12 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 12 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 8 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 8 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 8/24
+[0m[0;92mEnthusiast 12 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 5/16
+[0m[0;92mEnthusiast 1 recipe 8/25: green tea leaf, white tea leaf, spice, hibiscus[0m
+[0;92mEnthusiast 1 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 1 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 9 recipe 6/25: white tea leaf, chamomile, hibiscus, puffed rice[0m
+[0;92mEnthusiast 9 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 9 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 9 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 6/25
+[0m[0;92mEnthusiast 1 took spice (3 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 8/25
+[0m[0;92mEnthusiast 10 recipe 6/17: green tea leaf, chamomile, puffed rice[0m
+[0;92mEnthusiast 10 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 10 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 10 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 6/17
+[0m[0;92mEnthusiast 6 recipe 7/25: white tea leaf, green tea leaf, peppermint oil, spice[0m
+[0;92mEnthusiast 6 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 6 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 6 took spice (2 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 7/25
+[0m[0;92mEnthusiast 3 recipe 9/17: green tea leaf, hibiscus[0m
+[0;92mEnthusiast 15 recipe 5/19: white tea leaf, puffed rice, dried berries, chamomile[0m
+[0;92mEnthusiast 15 waiting for white tea leaf
+[0m[0;92mEnthusiast 5 recipe 7/17: white tea leaf, peppermint oil, spice, puffed rice, chamomile[0m
+[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 3 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 3 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 15 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 15 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 15 waiting for dried berries
+[0m[0;92mEnthusiast 3 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 9/17
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 5 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 5 took spice (1 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 5 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 7/17
+[0m[0;92mEnthusiast 1 recipe 9/25: green tea leaf, oolong, dried berries, spice[0m
+[0;92mEnthusiast 1 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 1 took oolong (4 remaining)
+[0m[0;92mEnthusiast 15 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 5/19
+[0m[0;92mEnthusiast 1 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 1 took spice (0 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 9/25
+[0m[0;92mEnthusiast 13 recipe 7/18: oolong, chamomile, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 13 took oolong (3 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 13 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 7/18
+[0m[0;92mEnthusiast 17 recipe 6/23: white tea leaf, green tea leaf, peppermint oil, chamomile, hibiscus[0m
+[0;92mEnthusiast 17 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 17 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 8 recipe 9/24: green tea leaf, white tea leaf, spice, hibiscus, chamomile[0m
+[0;92mEnthusiast 7 recipe 7/18: oolong, hibiscus, spice, peppermint oil[0m
+[0;92mEnthusiast 7 took oolong (2 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 7 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 7 took spice (3 remaining)
+[0m[0;92mEnthusiast 7 waiting for peppermint oil
+[0m[0;92mEnthusiast 17 took green tea leaf (2 remaining)
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 7 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 7/18
+[0m[0;92mEnthusiast 17 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 6/23
+[0m[0;92mEnthusiast 8 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 8 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 8 took spice (2 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 8 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 8 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 9/24
+[0m[0;92mEnthusiast 2 recipe 11/21: oolong, green tea leaf, dried berries[0m
+[0;92mEnthusiast 2 took oolong (1 remaining)
+[0m[0;92mEnthusiast 2 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;92mEnthusiast 1 recipe 10/25: green tea leaf, spice, puffed rice, hibiscus[0m
+[0;92mEnthusiast 1 waiting for green tea leaf
+[0m[0;92mEnthusiast 18 recipe 5/22: green tea leaf, oolong, dried berries, peppermint oil[0m
+[0;92mEnthusiast 4 recipe 9/22: white tea leaf, chamomile, peppermint oil[0m
+[0;92mEnthusiast 4 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 4 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 9/22
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 16 recipe 5/22: white tea leaf, spice, puffed rice, dried berries, peppermint oil[0m
+[0;92mEnthusiast 16 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took spice (1 remaining)
+[0m[0;92mEnthusiast 16 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 16 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 1 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 18 took oolong (0 remaining)
+[0m[0;92mEnthusiast 1 took spice (0 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 10/25
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 11/21
+[0m[0;92mEnthusiast 16 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 5/22
+[0m[0;92mEnthusiast 18 waiting for dried berries
+[0m[0;92mEnthusiast 7 recipe 8/18: green tea leaf, dried berries, chamomile, hibiscus[0m
+[0;92mEnthusiast 7 took green tea leaf (0 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 18 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 18 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 5/22
+[0m[0;92mEnthusiast 6 recipe 8/25: white tea leaf, peppermint oil, hibiscus, puffed rice[0m
+[0;92mEnthusiast 6 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 6 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 8/25
+[0m[0;92mEnthusiast 7 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 7 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 8/18
+[0m[0;92mEnthusiast 16 recipe 6/22: white tea leaf, oolong, peppermint oil, hibiscus, puffed rice, dried berries[0m
+[0;92mEnthusiast 16 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 16 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 16 waiting for oolong
+[0m[0;92mEnthusiast 14 recipe 6/16: white tea leaf, green tea leaf, dried berries, hibiscus, spice, puffed rice[0m
+[0;92mEnthusiast 14 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 14 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 14 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 14 waiting for dried berries
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 14 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 14 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 14 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 14 took spice (3 remaining)
+[0m[0;92mEnthusiast 14 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 6/16
+[0m[0;92mEnthusiast 15 recipe 6/19: oolong, hibiscus[0m
+[0;92mEnthusiast 2 recipe 12/21: white tea leaf, oolong, chamomile, peppermint oil, spice[0m
+[0;92mEnthusiast 2 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 16 took oolong (9 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 16 waiting for hibiscus
+[0m[0;92mEnthusiast 5 recipe 8/17: white tea leaf, dried berries, puffed rice[0m
+[0;92mEnthusiast 5 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 5 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 8/17
+[0m[0;92mEnthusiast 11 recipe 7/25: oolong, green tea leaf, spice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 15 took oolong (8 remaining)
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 2 took oolong (7 remaining)
+[0m[0;92mEnthusiast 11 took oolong (6 remaining)
+[0m[0;92mEnthusiast 11 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 11 took spice (2 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 11 waiting for dried berries
+[0m[0;92mEnthusiast 16 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 2 waiting for peppermint oil
+[0m[0;92mEnthusiast 16 took puffed rice (0 remaining)
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 2 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 2 took spice (1 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 12/21
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 15 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 6/19
+[0m[0;92mEnthusiast 11 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 18 recipe 6/22: white tea leaf, oolong, dried berries[0m
+[0;92mEnthusiast 18 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took oolong (5 remaining)
+[0m[0;92mEnthusiast 18 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 6/22
+[0m[0;92mEnthusiast 11 prepared tea 7/25
+[0m[0;92mEnthusiast 16 waiting for dried berries
+[0m[0;92mEnthusiast 12 recipe 6/16: oolong, white tea leaf, dried berries, hibiscus[0m
+[0;92mEnthusiast 12 took oolong (4 remaining)
+[0m[0;92mEnthusiast 12 took white tea leaf (1 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 13 recipe 8/18: white tea leaf, green tea leaf, puffed rice, chamomile, hibiscus, spice[0m
+[0;92mEnthusiast 13 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 13 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 13 waiting for puffed rice
+[0m[0;92mEnthusiast 16 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 6/22
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 12 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 6/16
+[0m[0;92mEnthusiast 13 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 13 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 13 took spice (0 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 8/18
+[0m[0;92mEnthusiast 16 recipe 7/22: white tea leaf, green tea leaf, peppermint oil[0m
+[0;92mEnthusiast 16 waiting for white tea leaf
+[0m[0;92mEnthusiast 5 recipe 9/17: green tea leaf, spice, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 5 waiting for green tea leaf
+[0m[0;92mEnthusiast 12 recipe 7/16: white tea leaf, oolong, peppermint oil, hibiscus[0m
+[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 16 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 12 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 12 took oolong (3 remaining)
+[0m[0;92mEnthusiast 12 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 7/16
+[0m[0;92mEnthusiast 10 recipe 7/17: oolong, spice, peppermint oil[0m
+[0;92mEnthusiast 10 took oolong (2 remaining)
+[0m[0;92mEnthusiast 10 waiting for spice
+[0m[0;92mEnthusiast 5 took green tea leaf (2 remaining)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 16 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 7/22
+[0m[0;92mEnthusiast 10 took spice (3 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 7/17
+[0m[0;92mEnthusiast 5 took spice (2 remaining)
+[0m[0;92mEnthusiast 5 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 9/17
+[0m[0;92mEnthusiast 9 recipe 7/25: white tea leaf, spice, dried berries[0m
+[0;92mEnthusiast 9 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 9 took spice (1 remaining)
+[0m[0;92mEnthusiast 9 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 7/25
+[0m[0;92mEnthusiast 8 recipe 10/24: white tea leaf, oolong, peppermint oil[0m
+[0;92mEnthusiast 8 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 8 took oolong (1 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 10/24
+[0m[0;92mEnthusiast 4 recipe 10/22: oolong, green tea leaf, chamomile, dried berries[0m
+[0;92mEnthusiast 4 took oolong (0 remaining)
+[0m[0;92mEnthusiast 4 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 4 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 10/22
+[0m[0;92mEnthusiast 15 recipe 7/19: green tea leaf, spice, chamomile[0m
+[0;92mEnthusiast 15 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 15 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 15 took spice (0 remaining)
+[0m[0;92mEnthusiast 15 waiting for chamomile
+[0m[0;92mEnthusiast 6 recipe 9/25: oolong, peppermint oil, dried berries, spice, chamomile[0m
+[0;92mEnthusiast 6 waiting for oolong
+[0m[0;92mEnthusiast 14 recipe 7/16: oolong, chamomile[0m
+[0;92mEnthusiast 3 recipe 10/17: oolong, white tea leaf, chamomile, puffed rice, spice, dried berries[0m
+[0;92mEnthusiast 1 recipe 11/25: white tea leaf, green tea leaf, puffed rice, hibiscus, dried berries, peppermint oil[0m
+[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 1 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;92mEnthusiast 5 recipe 10/17: white tea leaf, green tea leaf, peppermint oil[0m
+[0;92mEnthusiast 5 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 5 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 10/17
+[0m[0;92mEnthusiast 13 recipe 9/18: green tea leaf, white tea leaf, dried berries, chamomile[0m
+[0;92mEnthusiast 13 waiting for green tea leaf
+[0m[0;92mEnthusiast 17 recipe 7/23: green tea leaf, peppermint oil[0m
+[0;92mEnthusiast 11 recipe 8/25: oolong, chamomile, hibiscus, peppermint oil[0m
+[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 11/25
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 6 took oolong (9 remaining)
+[0m[0;92mEnthusiast 6 waiting for peppermint oil
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 14 took oolong (8 remaining)
+[0m[0;92mEnthusiast 3 took oolong (7 remaining)
+[0m[0;92mEnthusiast 3 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 11 took oolong (6 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 7/19
+[0m[0;92mEnthusiast 18 recipe 7/22: oolong, peppermint oil, puffed rice, chamomile, dried berries[0m
+[0;92mEnthusiast 18 took oolong (5 remaining)
+[0m[0;92mEnthusiast 2 recipe 13/21: white tea leaf, peppermint oil, hibiscus[0m
+[0;92mEnthusiast 2 waiting for white tea leaf
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 13 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 10 recipe 8/17: white tea leaf, dried berries, spice, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 17 took green tea leaf (1 remaining)
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 6 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 2 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 13 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 13 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 9/18
+[0m[0;92mEnthusiast 10 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 10 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 10 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 10 waiting for spice
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 7 recipe 9/18: white tea leaf, green tea leaf, hibiscus, peppermint oil, spice, dried berries[0m
+[0;92mEnthusiast 7 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 7 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 2 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 18 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 13/21
+[0m[0;92mEnthusiast 18 took puffed rice (3 remaining)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 14 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 7/16
+[0m[0;92mEnthusiast 10 took spice (3 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 11 waiting for hibiscus
+[0m[0;92mEnthusiast 18 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 18 waiting for dried berries
+[0m[0;92mEnthusiast 6 took spice (2 remaining)
+[0m[0;92mEnthusiast 3 took spice (1 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 10 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 8/17
+[0m[0;92mEnthusiast 6 waiting for chamomile
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 6 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 9/25
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 18 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 7 took spice (0 remaining)
+[0m[0;92mEnthusiast 7 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 9/18
+[0m[0;92mEnthusiast 18 prepared tea 7/22
+[0m[0;92mEnthusiast 17 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 7/23
+[0m[0;92mEnthusiast 3 waiting for dried berries
+[0m[0;92mEnthusiast 5 recipe 11/17: oolong, peppermint oil, spice[0m
+[0;92mEnthusiast 5 took oolong (4 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 5 waiting for spice
+[0m[0;92mEnthusiast 16 recipe 8/22: green tea leaf, spice, chamomile, puffed rice, hibiscus[0m
+[0;92mEnthusiast 16 waiting for green tea leaf
+[0m[0;92mEnthusiast 11 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 8/25
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 3 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 10/17
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 16 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 5 took spice (3 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 11/17
+[0m[0;92mEnthusiast 16 took spice (2 remaining)
+[0m[0;92mEnthusiast 16 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 16 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 16 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 8/22
+[0m[0;92mEnthusiast 12 recipe 8/16: green tea leaf, oolong, hibiscus, dried berries, peppermint oil[0m
+[0;92mEnthusiast 12 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 12 took oolong (3 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 12 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 12 waiting for peppermint oil
+[0m[0;92mEnthusiast 17 recipe 8/23: oolong, green tea leaf, hibiscus, spice, peppermint oil, chamomile[0m
+[0;92mEnthusiast 17 took oolong (2 remaining)
+[0m[0;92mEnthusiast 17 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 17 took spice (1 remaining)
+[0m[0;92mEnthusiast 8 recipe 11/24: green tea leaf, white tea leaf, dried berries, spice, hibiscus[0m
+[0;92mEnthusiast 8 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 8 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 waiting for dried berries
+[0m[0;92mEnthusiast 9 recipe 8/25: green tea leaf, oolong, peppermint oil, chamomile[0m
+[0;92mEnthusiast 9 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took oolong (1 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 8 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 8 took spice (0 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 11/24
+[0m[0;92mEnthusiast 15 recipe 8/19: white tea leaf, oolong, dried berries, spice[0m
+[0;92mEnthusiast 15 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 15 took oolong (0 remaining)
+[0m[0;92mEnthusiast 15 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 15 waiting for spice
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 4 recipe 11/22: oolong, green tea leaf, puffed rice, spice, chamomile, dried berries[0m
+[0;92mEnthusiast 4 waiting for oolong
+[0m[0;92mEnthusiast 15 took spice (3 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 8/19
+[0m[0;92mEnthusiast 12 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 8/16
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 2 recipe 14/21: green tea leaf, oolong, spice, puffed rice, dried berries, chamomile[0m
+[0;92mEnthusiast 2 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 8/23
+[0m[0;92mEnthusiast 4 took oolong (9 remaining)
+[0m[0;92mEnthusiast 4 waiting for green tea leaf
+[0m[0;92mEnthusiast 2 took oolong (8 remaining)
+[0m[0;92mEnthusiast 2 took spice (2 remaining)
+[0m[0;92mEnthusiast 2 waiting for puffed rice
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 4 took green tea leaf (2 remaining)
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 2 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 9 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 9 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 8/25
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;92mEnthusiast 4 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 4 took spice (1 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (1 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 14/21
+[0m[0;92mEnthusiast 4 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 11/22
+[0m[0;92mEnthusiast 14 recipe 8/16: green tea leaf, dried berries[0m
+[0;92mEnthusiast 14 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 14 waiting for dried berries
+[0m[0;92mEnthusiast 1 recipe 12/25: oolong, white tea leaf, puffed rice, peppermint oil, spice, hibiscus[0m
+[0;92mEnthusiast 1 took oolong (7 remaining)
+[0m[0;92mEnthusiast 1 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 1 took spice (0 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 12/25
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 14 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 8/16
+[0m[0;92mEnthusiast 17 recipe 9/23: white tea leaf, spice, peppermint oil[0m
+[0;92mEnthusiast 17 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 5 recipe 12/17: oolong, peppermint oil, chamomile, puffed rice, dried berries[0m
+[0;92mEnthusiast 5 took oolong (6 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 5 waiting for chamomile
+[0m[0;92mEnthusiast 7 recipe 10/18: oolong, spice, peppermint oil, dried berries, hibiscus[0m
+[0;92mEnthusiast 7 took oolong (5 remaining)
+[0m[0;92mEnthusiast 7 waiting for spice
+[0m[0;92mEnthusiast 15 recipe 9/19: white tea leaf, puffed rice[0m
+[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 13 recipe 10/18: green tea leaf, white tea leaf, dried berries, puffed rice[0m
+[0;92mEnthusiast 8 recipe 12/24: oolong, green tea leaf, puffed rice, peppermint oil[0m
+[0;92mEnthusiast 13 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took oolong (4 remaining)
+[0m[0;92mEnthusiast 8 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 18 recipe 8/22: white tea leaf, hibiscus, peppermint oil, spice[0m
+[0;92mEnthusiast 10 recipe 9/17: green tea leaf, spice, puffed rice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 17 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 6 recipe 10/25: oolong, green tea leaf, puffed rice, peppermint oil, hibiscus, dried berries[0m
+[0;92mEnthusiast 6 took oolong (3 remaining)
+[0m[0;92mEnthusiast 8 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 12/24
+[0m[0;92mEnthusiast 5 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 5 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 12/17
+[0m[0;92mEnthusiast 15 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 15 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 9/19
+[0m[0;92mEnthusiast 7 took spice (3 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 7 waiting for dried berries
+[0m[0;92mEnthusiast 17 took spice (2 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 9/23
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 7 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 10/18
+[0m[0;92mEnthusiast 10 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 10 took spice (1 remaining)
+[0m[0;92mEnthusiast 10 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 10 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 10 waiting for peppermint oil
+[0m[0;92mEnthusiast 6 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 13 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 13 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 13 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 10/18
+[0m[0;92mEnthusiast 18 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 4 recipe 12/22: white tea leaf, green tea leaf, puffed rice, spice, dried berries[0m
+[0;92mEnthusiast 4 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 4 waiting for green tea leaf
+[0m[0;92mEnthusiast 7 recipe 11/18: oolong, hibiscus, chamomile[0m
+[0;92mEnthusiast 7 took oolong (2 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 7 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 11/18
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 17 recipe 10/23: white tea leaf, hibiscus, spice, dried berries[0m
+[0;92mEnthusiast 16 recipe 9/22: oolong, white tea leaf, chamomile, puffed rice, spice[0m
+[0;92mEnthusiast 17 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 waiting for hibiscus
+[0m[0;92mEnthusiast 16 took oolong (1 remaining)
+[0m[0;92mEnthusiast 16 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 16 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 16 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 16 took spice (0 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 9/22
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 15 recipe 10/19: white tea leaf, green tea leaf, hibiscus, spice, dried berries, chamomile[0m
+[0;92mEnthusiast 10 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 10 waiting for dried berries
+[0m[0;92mEnthusiast 4 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 4 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 4 waiting for spice
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 10 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 9/17
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 1 recipe 13/25: oolong, puffed rice, dried berries, chamomile, hibiscus[0m
+[0;92mEnthusiast 17 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 15 waiting for white tea leaf
+[0m[0;92mEnthusiast 3 recipe 11/17: oolong, chamomile[0m
+[0;92mEnthusiast 3 took oolong (0 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 11/17
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 18 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 1 waiting for oolong
+[0m[0;92mEnthusiast 13 recipe 11/18: oolong, green tea leaf, dried berries, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 16 recipe 10/22: green tea leaf, oolong, hibiscus, dried berries, spice[0m
+[0;92mEnthusiast 16 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 4 took spice (3 remaining)
+[0m[0;92mEnthusiast 15 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 15 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 15 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 15 took spice (2 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 17 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 10/25
+[0m[0;92mEnthusiast 17 waiting for dried berries
+[0m[0;92mEnthusiast 11 recipe 9/25: green tea leaf, puffed rice, peppermint oil[0m
+[0;92mEnthusiast 11 waiting for green tea leaf
+[0m[0;92mEnthusiast 7 recipe 12/18: white tea leaf, oolong, puffed rice, chamomile[0m
+[0;92mEnthusiast 7 took white tea leaf (5 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 17 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 10/23
+[0m[0;92mEnthusiast 11 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 9/25
+[0m[0;92mEnthusiast 18 took spice (0 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 8/22
+[0m[0;92mEnthusiast 15 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 10/19
+[0m[0;92mEnthusiast 4 waiting for dried berries
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 2 recipe 15/21: oolong, spice, dried berries[0m
+[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 1 took oolong (9 remaining)
+[0m[0;92mEnthusiast 1 waiting for puffed rice
+[0m[0;92mEnthusiast 13 took oolong (8 remaining)
+[0m[0;92mEnthusiast 13 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took oolong (7 remaining)
+[0m[0;92mEnthusiast 7 took oolong (6 remaining)
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 1 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 7 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 7 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 12/18
+[0m[0;92mEnthusiast 4 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 12/22
+[0m[0;92mEnthusiast 13 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 13 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 11/18
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;92mEnthusiast 12 recipe 9/16: white tea leaf, chamomile[0m
+[0;92mEnthusiast 12 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 12 waiting for chamomile
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 16 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 2 took oolong (5 remaining)
+[0m[0;92mEnthusiast 2 waiting for spice
+[0m[0;92mEnthusiast 12 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 9/16
+[0m[0;92mEnthusiast 1 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 13/25
+[0m[0;92mEnthusiast 16 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 5 recipe 13/17: green tea leaf, white tea leaf, chamomile, peppermint oil[0m
+[0;92mEnthusiast 5 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 5 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 5 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 13/17
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 9 recipe 9/25: green tea leaf, white tea leaf, hibiscus, chamomile, puffed rice, spice[0m
+[0;92mEnthusiast 9 waiting for green tea leaf
+[0m[0;92mEnthusiast 2 took spice (3 remaining)
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;92mEnthusiast 3 recipe 12/17: green tea leaf, hibiscus, puffed rice[0m
+[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 4 recipe 13/22: white tea leaf, green tea leaf, peppermint oil[0m
+[0;92mEnthusiast 4 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 16 took spice (2 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 10/22
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 9 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 9 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 9 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 9 took spice (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 9/25
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 15/21
+[0m[0;92mEnthusiast 3 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 3 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 12/17
+[0m[0;92mEnthusiast 10 recipe 10/17: white tea leaf, oolong, puffed rice, spice, dried berries, chamomile[0m
+[0;92mEnthusiast 10 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 10 took oolong (4 remaining)
+[0m[0;92mEnthusiast 4 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 10 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 4 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 10 took spice (0 remaining)
+[0m[0;92mEnthusiast 10 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 10 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 10/17
+[0m[0;92mEnthusiast 4 prepared tea 13/22
+[0m[0;92mEnthusiast 8 recipe 13/24: green tea leaf, white tea leaf, chamomile[0m
+[0;92mEnthusiast 8 waiting for green tea leaf
+[0m[0;92mEnthusiast 14 recipe 9/16: white tea leaf, chamomile[0m
+[0;92mEnthusiast 14 waiting for white tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 8 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 14 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 14 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 9/16
+[0m[0;92mEnthusiast 8 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 8 waiting for chamomile
+[0m[0;92mEnthusiast 6 recipe 11/25: green tea leaf, peppermint oil, dried berries[0m
+[0;92mEnthusiast 6 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 6 waiting for dried berries
+[0m[0;92mEnthusiast 5 recipe 14/17: oolong, white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 5 took oolong (3 remaining)
+[0m[0;92mEnthusiast 5 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 5 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 5 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 14/17
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 8 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 13/24
+[0m[0;92mEnthusiast 7 recipe 13/18: white tea leaf, oolong, spice[0m
+[0;92mEnthusiast 7 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 7 took oolong (2 remaining)
+[0m[0;92mEnthusiast 7 waiting for spice
+[0m[0;92mEnthusiast 18 recipe 9/22: oolong, peppermint oil, chamomile, puffed rice, hibiscus[0m
+[0;92mEnthusiast 18 took oolong (1 remaining)
+[0m[0;92mEnthusiast 18 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 18 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 18 waiting for puffed rice
+[0m[0;92mEnthusiast 6 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 11/25
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 14 recipe 10/16: oolong, puffed rice, hibiscus, spice, peppermint oil[0m
+[0;92mEnthusiast 14 took oolong (0 remaining)
+[0m[0;92mEnthusiast 7 took spice (3 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 13/18
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 18 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 9/22
+[0m[0;92mEnthusiast 14 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 14 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 14 took spice (2 remaining)
+[0m[0;92mEnthusiast 14 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 10/16
+[0m[0;92mEnthusiast 1 recipe 14/25: white tea leaf, hibiscus, chamomile[0m
+[0;92mEnthusiast 1 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 1 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 1 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 14/25
+[0m[0;92mEnthusiast 5 recipe 15/17: green tea leaf, spice, puffed rice, chamomile[0m
+[0;92mEnthusiast 5 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 5 took spice (1 remaining)
+[0m[0;92mEnthusiast 5 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 5 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 15/17
+[0m[0;92mEnthusiast 18 recipe 10/22: green tea leaf, oolong, dried berries, spice[0m
+[0;92mEnthusiast 18 waiting for green tea leaf
+[0m[0;92mEnthusiast 11 recipe 10/25: white tea leaf, spice, chamomile, puffed rice[0m
+[0;92mEnthusiast 11 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 11 took spice (0 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 10/25
+[0m[0;92mEnthusiast 17 recipe 11/23: oolong, chamomile, spice[0m
+[0;92mEnthusiast 17 waiting for oolong
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 17 took oolong (9 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 17 waiting for spice
+[0m[0;92mEnthusiast 15 recipe 11/19: white tea leaf, oolong, hibiscus[0m
+[0;92mEnthusiast 15 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 15 took oolong (8 remaining)
+[0m[0;92mEnthusiast 15 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 11/19
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 13 recipe 12/18: green tea leaf, hibiscus, peppermint oil, puffed rice, spice[0m
+[0;92mEnthusiast 17 took spice (3 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 11/23
+[0m[0;92mEnthusiast 18 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took oolong (7 remaining)
+[0m[0;92mEnthusiast 18 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 18 took spice (2 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 10/22
+[0m[0;92mEnthusiast 5 recipe 16/17: white tea leaf, spice, chamomile[0m
+[0;92mEnthusiast 5 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 10 recipe 11/17: green tea leaf, peppermint oil, spice, dried berries, chamomile[0m
+[0;92mEnthusiast 10 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 10 took spice (1 remaining)
+[0m[0;92mEnthusiast 10 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 5 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 5 took spice (0 remaining)
+[0m[0;92mEnthusiast 5 waiting for chamomile
+[0m[0;92mEnthusiast 10 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 13 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 13 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 13 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 13 waiting for spice
+[0m[0;92mEnthusiast 3 recipe 13/17: white tea leaf, green tea leaf, chamomile[0m
+[0;92mEnthusiast 3 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 3 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 3 took green tea leaf (2 remaining)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 13 took spice (3 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 12/18
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 5 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 16/17
+[0m[0;92mEnthusiast 10 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 4 recipe 14/22: oolong, dried berries, hibiscus, puffed rice[0m
+[0;92mEnthusiast 4 took oolong (6 remaining)
+[0m[0;92mEnthusiast 4 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 4 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 14/22
+[0m[0;92mEnthusiast 10 prepared tea 11/17
+[0m[0;92mEnthusiast 3 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 13/17
+[0m[0;92mEnthusiast 16 recipe 11/22: oolong, green tea leaf, spice, puffed rice, chamomile, hibiscus[0m
+[0;92mEnthusiast 16 took oolong (5 remaining)
+[0m[0;92mEnthusiast 16 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took spice (2 remaining)
+[0m[0;92mEnthusiast 16 waiting for puffed rice
+[0m[0;92mEnthusiast 12 recipe 10/16: white tea leaf, dried berries, puffed rice, hibiscus, chamomile[0m
+[0;92mEnthusiast 12 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 12 waiting for dried berries
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;92mEnthusiast 13 recipe 13/18: white tea leaf, hibiscus[0m
+[0;92mEnthusiast 13 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 13 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 13/18
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 2 recipe 16/21: oolong, green tea leaf, hibiscus, chamomile, puffed rice[0m
+[0;92mEnthusiast 2 took oolong (4 remaining)
+[0m[0;92mEnthusiast 2 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 7 recipe 14/18: green tea leaf, puffed rice, dried berries, spice[0m
+[0;92mEnthusiast 9 recipe 10/25: oolong, hibiscus, spice[0m
+[0;92mEnthusiast 7 waiting for green tea leaf
+[0m[0;92mEnthusiast 9 took oolong (3 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 9 took spice (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 10/25
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 7 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 4 recipe 15/22: white tea leaf, puffed rice[0m
+[0;92mEnthusiast 4 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 12 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 16 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 16 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 16 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 11/22
+[0m[0;92mEnthusiast 2 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 9 recipe 11/25: oolong, white tea leaf, spice[0m
+[0;92mEnthusiast 9 took oolong (2 remaining)
+[0m[0;92mEnthusiast 9 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took spice (0 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 11/25
+[0m[0;92mEnthusiast 8 recipe 14/24: green tea leaf, white tea leaf, chamomile[0m
+[0;92mEnthusiast 8 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 8 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 14/24
+[0m[0;92mEnthusiast 7 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 7 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 7 waiting for spice
+[0m[0;92mEnthusiast 6 recipe 12/25: white tea leaf, chamomile, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 6 waiting for white tea leaf
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 2 prepared tea 16/21
+[0m[0;92mEnthusiast 3 recipe 14/17: white tea leaf, peppermint oil, spice[0m
+[0;92mEnthusiast 4 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 15/22
+[0m[0;92mEnthusiast 7 took spice (3 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 14/18
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 12 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 12 waiting for chamomile
+[0m[0;92mEnthusiast 4 recipe 16/22: white tea leaf, green tea leaf, hibiscus, dried berries[0m
+[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 6 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 13 recipe 14/18: oolong, green tea leaf, peppermint oil, spice, dried berries, hibiscus[0m
+[0;92mEnthusiast 13 took oolong (1 remaining)
+[0m[0;92mEnthusiast 13 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 13 took spice (2 remaining)
+[0m[0;92mEnthusiast 13 waiting for dried berries
+[0m[0;92mEnthusiast 3 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 3 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 3 took spice (1 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 14/17
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 13 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 13 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 13 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 14/18
+[0m[0;92mEnthusiast 11 recipe 11/25: green tea leaf, peppermint oil, dried berries[0m
+[0;92mEnthusiast 11 waiting for green tea leaf
+[0m[0;92mEnthusiast 4 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 12 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 10/16
+[0m[0;92mEnthusiast 14 recipe 11/16: green tea leaf, white tea leaf, puffed rice[0m
+[0;92mEnthusiast 15 recipe 12/19: green tea leaf, peppermint oil, chamomile, puffed rice, hibiscus[0m
+[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 17 recipe 12/23: green tea leaf, puffed rice, peppermint oil, chamomile[0m
+[0;92mEnthusiast 6 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 12/25
+[0m[0;92mEnthusiast 3 recipe 15/17: green tea leaf, chamomile, hibiscus[0m
+[0;92mEnthusiast 1 recipe 15/25: green tea leaf, puffed rice, peppermint oil, chamomile[0m
+[0;92mEnthusiast 18 recipe 11/22: green tea leaf, puffed rice, peppermint oil, chamomile[0m
+[0;92mEnthusiast 7 recipe 15/18: white tea leaf, green tea leaf, peppermint oil, spice, hibiscus[0m
+[0;92mEnthusiast 7 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 11 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 7 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 7 waiting for peppermint oil
+[0m[0;92mEnthusiast 14 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 14 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 14 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 11/16
+[0m[0;92mEnthusiast 15 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 7 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 7 took spice (0 remaining)
+[0m[0;92mEnthusiast 7 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 15/18
+[0m[0;92mEnthusiast 15 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 15 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 15 waiting for puffed rice
+[0m[0;92mEnthusiast 11 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 11 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 11/25
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 15 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 15 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 12/19
+[0m[0;92mEnthusiast 17 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 12/23
+[0m[0;92mEnthusiast 7 recipe 16/18: oolong, white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 7 took oolong (0 remaining)
+[0m[0;92mEnthusiast 7 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 16/18
+[0m[0;92mEnthusiast 3 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 3 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 3 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 15/17
+[0m[0;92mEnthusiast 1 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 1 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 1 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 15/25
+[0m[0;92mEnthusiast 18 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 18 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 18 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 18 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 4 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 4 waiting for dried berries
+[0m[0;92mEnthusiast 10 recipe 12/17: oolong, peppermint oil, chamomile, spice, hibiscus[0m
+[0;92mEnthusiast 10 waiting for oolong
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 4 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 16/22
+[0m[0;92mEnthusiast 9 recipe 12/25: green tea leaf, white tea leaf, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 9 waiting for green tea leaf
+[0m[0;92mEnthusiast 18 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 11/22
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 10 took oolong (9 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 10 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 10 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 9 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 9 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 9 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 10 took spice (3 remaining)
+[0m[0;92mEnthusiast 10 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 12/17
+[0m[0;92mEnthusiast 9 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 12/25
+[0m[0;92mEnthusiast 7 recipe 17/18: white tea leaf, peppermint oil, chamomile, dried berries[0m
+[0;92mEnthusiast 7 waiting for white tea leaf
+[0m[0;92mEnthusiast 6 recipe 13/25: white tea leaf, hibiscus, dried berries, peppermint oil, spice[0m
+[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 7 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 7 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 7 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 7 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 17/18
+[0m[0;92mEnthusiast 5 recipe 17/17: green tea leaf, peppermint oil, chamomile, dried berries[0m
+[0;92mEnthusiast 5 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 5 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 5 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 5 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 5 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 5 prepared tea 17/17
+[0m[0;92mEnthusiast 10 recipe 13/17: oolong, puffed rice, spice[0m
+[0;92mEnthusiast 10 took oolong (8 remaining)
+[0m[0;92mEnthusiast 10 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 10 took spice (2 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 13/17
+[0m[0;92mEnthusiast 6 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 6 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 13/25
+[0m[0;92mEnthusiast 3 recipe 16/17: green tea leaf, oolong, hibiscus, puffed rice[0m
+[0;92mEnthusiast 3 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 3 took oolong (7 remaining)
+[0m[0;92mEnthusiast 3 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 3 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 16/17
+[0m[0;92mEnthusiast 8 recipe 15/24: green tea leaf, hibiscus[0m
+[0;92mEnthusiast 8 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 2 recipe 17/21: white tea leaf, oolong, puffed rice, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 2 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 2 took oolong (6 remaining)
+[0m[0;92mEnthusiast 2 waiting for puffed rice
+[0m[0;92mEnthusiast 8 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 15/24
+[0m[0;92mEnthusiast 15 recipe 13/19: oolong, green tea leaf, hibiscus, chamomile[0m
+[0;92mEnthusiast 15 took oolong (5 remaining)
+[0m[0;92mEnthusiast 15 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 15 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 13/19
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 2 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 2 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 2 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 17/21
+[0m[0;92mEnthusiast 12 recipe 11/16: white tea leaf, chamomile, puffed rice, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 12 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 12 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 12 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 12 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 11/16
+[0m[0;92mEnthusiast 16 recipe 12/22: oolong, chamomile, hibiscus[0m
+[0;92mEnthusiast 16 took oolong (4 remaining)
+[0m[0;92mEnthusiast 16 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 1 recipe 16/25: white tea leaf, green tea leaf, puffed rice, spice, dried berries[0m
+[0;92mEnthusiast 1 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 1 took spice (0 remaining)
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;92mEnthusiast 16 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 16 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 12/22
+[0m[0;92mEnthusiast 9 recipe 13/25: green tea leaf, spice, puffed rice, hibiscus[0m
+[0;92mEnthusiast 9 waiting for green tea leaf
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 16/25
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 9 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 9 waiting for spice
+[0m[0;92mEnthusiast 11 recipe 12/25: white tea leaf, hibiscus, chamomile[0m
+[0;92mEnthusiast 11 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 12/25
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 9 took spice (3 remaining)
+[0m[0;92mEnthusiast 9 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 13/25
+[0m[0;92mEnthusiast 6 recipe 14/25: green tea leaf, white tea leaf, hibiscus, chamomile, spice[0m
+[0;92mEnthusiast 6 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 6 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 6 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 6 took spice (2 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 14/25
+[0m[0;92mEnthusiast 12 recipe 12/16: green tea leaf, hibiscus[0m
+[0;92mEnthusiast 12 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 12 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 13 recipe 15/18: white tea leaf, green tea leaf, chamomile, hibiscus[0m
+[0;92mEnthusiast 13 waiting for white tea leaf
+[0m[0;92mEnthusiast 12 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 12/16
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 13 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 13 waiting for green tea leaf
+[0m[0;92mEnthusiast 17 recipe 13/23: oolong, chamomile, dried berries[0m
+[0;92mEnthusiast 17 took oolong (3 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 17 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 13/23
+[0m[0;92mEnthusiast 14 recipe 12/16: oolong, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 14 took oolong (2 remaining)
+[0m[0;92mEnthusiast 14 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 14 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 12/16
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 8 recipe 16/24: oolong, dried berries, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 8 took oolong (1 remaining)
+[0m[0;92mEnthusiast 8 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 8 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 16/24
+[0m[0;92mEnthusiast 13 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 13 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 15/18
+[0m[0;92mEnthusiast 15 recipe 14/19: white tea leaf, chamomile[0m
+[0;92mEnthusiast 15 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 14/19
+[0m[0;92mEnthusiast 2 recipe 18/21: oolong, green tea leaf, chamomile, peppermint oil[0m
+[0;92mEnthusiast 2 took oolong (0 remaining)
+[0m[0;92mEnthusiast 2 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 2 waiting for chamomile
+[0m[0;92mEnthusiast 6 recipe 15/25: green tea leaf, oolong, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 6 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 waiting for oolong
+[0m[0;92mEnthusiast 4 recipe 17/22: white tea leaf, chamomile, peppermint oil[0m
+[0;92mEnthusiast 4 took white tea leaf (4 remaining)
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 14 recipe 13/16: white tea leaf, green tea leaf, chamomile, hibiscus[0m
+[0;92mEnthusiast 14 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 14 waiting for green tea leaf
+[0m[0;92mEnthusiast 2 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 2 waiting for peppermint oil
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 14 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 14 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 14 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 13/16
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 18 recipe 12/22: green tea leaf, white tea leaf, chamomile, spice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 18 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 18 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 18 took spice (1 remaining)
+[0m[0;92mEnthusiast 3 recipe 17/17: green tea leaf, white tea leaf, puffed rice, peppermint oil, spice, dried berries[0m
+[0;92mEnthusiast 3 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 3 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 3 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 6 took oolong (9 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 2 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 18/21
+[0m[0;92mEnthusiast 18 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 18 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 12/22
+[0m[0;92mEnthusiast 3 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 3 took spice (0 remaining)
+[0m[0;92mEnthusiast 3 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 4 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 17/22
+[0m[0;92mEnthusiast 6 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 15/25
+[0m[0;92mEnthusiast 15 recipe 15/19: white tea leaf, oolong, hibiscus, chamomile[0m
+[0;92mEnthusiast 15 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 15 took oolong (8 remaining)
+[0m[0;92mEnthusiast 15 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 15 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 15/19
+[0m[0;92mEnthusiast 8 recipe 17/24: white tea leaf, dried berries[0m
+[0;92mEnthusiast 8 waiting for white tea leaf
+[0m[0;92mEnthusiast 3 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 3 prepared tea 17/17
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 8 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 8 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 17/24
+[0m[0;92mEnthusiast 5 is done!
+[0m[0;92mEnthusiast 2 recipe 19/21: white tea leaf, oolong, puffed rice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 2 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 2 took oolong (7 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 2 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 2 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 2 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 19/21
+[0m[0;92mEnthusiast 1 recipe 17/25: green tea leaf, white tea leaf, spice[0m
+[0;92mEnthusiast 1 waiting for green tea leaf
+[0m[0;92mEnthusiast 18 recipe 13/22: oolong, green tea leaf, spice, puffed rice, chamomile, hibiscus[0m
+[0;92mEnthusiast 18 took oolong (6 remaining)
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 1 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 1 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 10 recipe 14/17: green tea leaf, puffed rice[0m
+[0;92mEnthusiast 10 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 10 waiting for puffed rice
+[0m[0;92mEnthusiast 14 recipe 14/16: white tea leaf, green tea leaf, dried berries[0m
+[0;92mEnthusiast 14 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 14 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 14 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 14/16
+[0m[0;92mEnthusiast 18 waiting for green tea leaf
+[0m[0;92mEnthusiast 2 recipe 20/21: green tea leaf, oolong, puffed rice, dried berries, peppermint oil[0m
+[0;92mEnthusiast 17 recipe 14/23: green tea leaf, white tea leaf, peppermint oil, dried berries, hibiscus[0m
+[0;92mEnthusiast 7 recipe 18/18: white tea leaf, chamomile[0m
+[0;92mEnthusiast 7 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 7 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 7 prepared tea 18/18
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 11 recipe 13/25: green tea leaf, hibiscus[0m
+[0;92mEnthusiast 1 took spice (3 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 17/25
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 10 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 14/17
+[0m[0;92mEnthusiast 18 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took spice (2 remaining)
+[0m[0;92mEnthusiast 18 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 18 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 18 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 13/22
+[0m[0;92mEnthusiast 2 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 17 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 17 waiting for dried berries
+[0m[0;92mEnthusiast 2 took oolong (5 remaining)
+[0m[0;92mEnthusiast 2 took puffed rice (3 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 17 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 2 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 2 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 20/21
+[0m[0;92mEnthusiast 17 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 14/23
+[0m[0;92mEnthusiast 6 recipe 16/25: white tea leaf, hibiscus, spice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 6 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 waiting for hibiscus
+[0m[0;92mEnthusiast 11 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 16 recipe 13/22: oolong, green tea leaf, dried berries, spice, peppermint oil[0m
+[0;92mEnthusiast 16 took oolong (4 remaining)
+[0m[0;92mEnthusiast 12 recipe 13/16: green tea leaf, chamomile, peppermint oil, puffed rice, spice[0m
+[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 6 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 6 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 6 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 6 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 11 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 16/25
+[0m[0;92mEnthusiast 11 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 13/25
+[0m[0;92mEnthusiast 16 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 16 took spice (0 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 13/22
+[0m[0;92mEnthusiast 13 recipe 16/18: white tea leaf, oolong, peppermint oil, spice, dried berries[0m
+[0;92mEnthusiast 13 waiting for white tea leaf
+[0m[0;92mEnthusiast 12 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 12 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 12 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 12 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 12 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 9 recipe 14/25: white tea leaf, peppermint oil, spice, hibiscus, chamomile[0m
+[0;92mEnthusiast 16 recipe 14/22: oolong, white tea leaf, chamomile[0m
+[0;92mEnthusiast 16 took oolong (3 remaining)
+[0m[0;92mEnthusiast 12 took spice (3 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 13/16
+[0m[0;92mEnthusiast 13 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 13 took oolong (2 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 13 took spice (2 remaining)
+[0m[0;92mEnthusiast 13 waiting for dried berries
+[0m[0;92mEnthusiast 9 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 6 recipe 17/25: oolong, white tea leaf, hibiscus, spice, chamomile, dried berries[0m
+[0;92mEnthusiast 6 took oolong (1 remaining)
+[0m[0;92mEnthusiast 6 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 6 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 9 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 9 took spice (0 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 9 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 14/25
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 13 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 3 is done!
+[0m[0;92mEnthusiast 13 prepared tea 16/18
+[0m[0;92mEnthusiast 14 recipe 15/16: white tea leaf, oolong, spice, chamomile, dried berries, puffed rice[0m
+[0;92mEnthusiast 14 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 14 took oolong (0 remaining)
+[0m[0;92mEnthusiast 14 waiting for spice
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 17/25
+[0m[0;92mEnthusiast 16 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 16 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 14/22
+[0m[0;92mEnthusiast 10 recipe 15/17: white tea leaf, oolong, peppermint oil, dried berries, hibiscus, chamomile[0m
+[0;92mEnthusiast 10 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 10 waiting for oolong
+[0m[0;92mEnthusiast 4 recipe 18/22: oolong, peppermint oil, hibiscus, dried berries[0m
+[0;92mEnthusiast 15 recipe 16/19: green tea leaf, white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 15 waiting for green tea leaf
+[0m[0;92mEnthusiast 8 recipe 18/24: green tea leaf, oolong, puffed rice, dried berries[0m
+[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 15 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 8 took green tea leaf (1 remaining)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 15 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 15 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 16/19
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 14 took spice (3 remaining)
+[0m[0;92mEnthusiast 14 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 14 waiting for dried berries
+[0m[0;92mEnthusiast 10 took oolong (9 remaining)
+[0m[0;92mEnthusiast 1 recipe 18/25: green tea leaf, oolong, spice[0m
+[0;92mEnthusiast 1 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 1 took oolong (8 remaining)
+[0m[0;92mEnthusiast 1 took spice (2 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 18/25
+[0m[0;92mEnthusiast 4 took oolong (7 remaining)
+[0m[0;92mEnthusiast 8 took oolong (6 remaining)
+[0m[0;92mEnthusiast 8 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 9 recipe 15/25: white tea leaf, green tea leaf, chamomile, dried berries[0m
+[0;92mEnthusiast 9 waiting for white tea leaf
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 12 recipe 14/16: oolong, white tea leaf, peppermint oil, hibiscus, puffed rice[0m
+[0;92mEnthusiast 12 took oolong (5 remaining)
+[0m[0;92mEnthusiast 16 recipe 15/22: white tea leaf, green tea leaf, dried berries, hibiscus, peppermint oil, spice[0m
+[0;92mEnthusiast 10 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 14 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 14 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 15/16
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 8 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 18/24
+[0m[0;92mEnthusiast 4 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 4 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 4 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 18/22
+[0m[0;92mEnthusiast 10 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 10 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 10 waiting for chamomile
+[0m[0;92mEnthusiast 2 recipe 21/21: green tea leaf, white tea leaf, puffed rice, chamomile[0m
+[0;92mEnthusiast 2 waiting for green tea leaf
+[0m[0;92mEnthusiast 9 took white tea leaf (6 remaining)
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 12 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 16 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 12 waiting for peppermint oil
+[0m[0;92mEnthusiast 2 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 2 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 2 waiting for puffed rice
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 9 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 16 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 16 waiting for dried berries
+[0m[0;92mEnthusiast 12 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 10 took chamomile (5 remaining)
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 2 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 2 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 2 prepared tea 21/21
+[0m[0;92mEnthusiast 12 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 14/16
+[0m[0;92mEnthusiast 10 prepared tea 15/17
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 16 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 16 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 16 took spice (1 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 15/22
+[0m[0;92mEnthusiast 9 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 9 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 15/25
+[0m[0;92mEnthusiast 18 recipe 14/22: white tea leaf, chamomile, hibiscus[0m
+[0;92mEnthusiast 18 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 14/22
+[0m[0;92mEnthusiast 6 recipe 18/25: green tea leaf, oolong, hibiscus, puffed rice, chamomile[0m
+[0;92mEnthusiast 6 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 4 recipe 19/22: green tea leaf, chamomile, hibiscus, puffed rice[0m
+[0;92mEnthusiast 6 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 6 took oolong (4 remaining)
+[0m[0;92mEnthusiast 6 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 4 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 6 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 6 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 18/25
+[0m[0;92mEnthusiast 4 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 4 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 19/22
+[0m[0;92mEnthusiast 2 is done!
+[0m[0;92mEnthusiast 7 is done!
+[0m[0;92mEnthusiast 9 recipe 16/25: oolong, dried berries[0m
+[0;92mEnthusiast 9 took oolong (3 remaining)
+[0m[0;92mEnthusiast 9 waiting for dried berries
+[0m[0;92mEnthusiast 12 recipe 15/16: green tea leaf, hibiscus, dried berries, puffed rice, spice[0m
+[0;92mEnthusiast 12 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 12 took hibiscus (6 remaining)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 16/25
+[0m[0;92mEnthusiast 17 recipe 15/23: white tea leaf, spice, peppermint oil, dried berries[0m
+[0;92mEnthusiast 17 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 took spice (0 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 17 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 15/23
+[0m[0;92mEnthusiast 12 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 12 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 12 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 12 waiting for spice
+[0m[0;92mEnthusiast 11 recipe 14/25: oolong, dried berries, hibiscus, puffed rice[0m
+[0;92mEnthusiast 11 took oolong (2 remaining)
+[0m[0;92mEnthusiast 11 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 14/25
+[0m[0;92mEnthusiast 13 recipe 17/18: green tea leaf, white tea leaf, peppermint oil, spice[0m
+[0;92mEnthusiast 13 waiting for green tea leaf
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 12 took spice (3 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 15/16
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 13 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 13 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 13 took spice (2 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 17/18
+[0m[0;92mEnthusiast 16 recipe 16/22: white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 16 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 16 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 16/22
+[0m[0;92mEnthusiast 1 recipe 19/25: white tea leaf, spice, dried berries[0m
+[0;92mEnthusiast 1 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 1 took spice (1 remaining)
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;92mEnthusiast 9 recipe 17/25: green tea leaf, spice, puffed rice[0m
+[0;92mEnthusiast 9 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took spice (0 remaining)
+[0m[0;92mEnthusiast 9 waiting for puffed rice
+[0m[0;92mEnthusiast 15 recipe 17/19: green tea leaf, oolong, hibiscus[0m
+[0;92mEnthusiast 15 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 15 took oolong (1 remaining)
+[0m[0;92mEnthusiast 15 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 17/19
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 19/25
+[0m[0;92mEnthusiast 9 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 17/25
+[0m[0;92mEnthusiast 6 recipe 19/25: white tea leaf, hibiscus, dried berries, chamomile[0m
+[0;92mEnthusiast 6 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 6 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 19/25
+[0m[0;92mEnthusiast 14 recipe 16/16: green tea leaf, oolong, dried berries, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 14 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 14 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 14 took oolong (0 remaining)
+[0m[0;92mEnthusiast 14 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 14 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 14 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 14 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 14 prepared tea 16/16
+[0m[0;92mEnthusiast 4 recipe 20/22: oolong, spice[0m
+[0;92mEnthusiast 4 waiting for oolong
+[0m[0;92mEnthusiast 9 recipe 18/25: oolong, puffed rice, spice[0m
+[0;92mEnthusiast 8 recipe 19/24: green tea leaf, dried berries, chamomile, spice[0m
+[0;92mEnthusiast 8 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 8 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 8 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 8 waiting for spice
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 4 took oolong (9 remaining)
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 8 took spice (3 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 19/24
+[0m[0;92mEnthusiast 9 took oolong (8 remaining)
+[0m[0;92mEnthusiast 9 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 9 took spice (2 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 18/25
+[0m[0;92mEnthusiast 4 took spice (1 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 20/22
+[0m[0;92mEnthusiast 8 recipe 20/24: green tea leaf, peppermint oil[0m
+[0;92mEnthusiast 8 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 20/24
+[0m[0;92mEnthusiast 18 recipe 15/22: white tea leaf, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 18 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 18 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 15/22
+[0m[0;92mEnthusiast 14 is done!
+[0m[0;92mEnthusiast 11 recipe 15/25: green tea leaf, oolong, chamomile, peppermint oil, puffed rice, spice[0m
+[0;92mEnthusiast 11 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 18 recipe 16/22: green tea leaf, oolong, chamomile, puffed rice, dried berries, hibiscus[0m
+[0;92mEnthusiast 11 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 11 took oolong (7 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 11 waiting for peppermint oil
+[0m[0;92mEnthusiast 18 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 18 took oolong (6 remaining)
+[0m[0;92mEnthusiast 18 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 18 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 18 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 18 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 16/22
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 11 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 11 took spice (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 15/25
+[0m[0;92mEnthusiast 10 recipe 16/17: oolong, puffed rice[0m
+[0;92mEnthusiast 10 took oolong (5 remaining)
+[0m[0;92mEnthusiast 10 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 16/17
+[0m[0;92mEnthusiast 17 recipe 16/23: oolong, green tea leaf, spice, hibiscus, dried berries, puffed rice[0m
+[0;92mEnthusiast 17 took oolong (4 remaining)
+[0m[0;92mEnthusiast 17 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 17 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 17 took spice (3 remaining)
+[0m[0;92mEnthusiast 17 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 1 recipe 20/25: green tea leaf, chamomile[0m
+[0;92mEnthusiast 1 waiting for green tea leaf
+[0m[0;92mEnthusiast 12 recipe 16/16: oolong, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 12 took oolong (3 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 17 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 17 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 16/23
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 12 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 12 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 12 prepared tea 16/16
+[0m[0;92mEnthusiast 1 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 20/25
+[0m[0;92mEnthusiast 15 recipe 18/19: green tea leaf, spice, dried berries[0m
+[0;92mEnthusiast 15 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 15 took spice (2 remaining)
+[0m[0;92mEnthusiast 15 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 15 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 18/19
+[0m[0;92mEnthusiast 13 recipe 18/18: green tea leaf, white tea leaf, chamomile, peppermint oil, dried berries[0m
+[0;92mEnthusiast 13 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 13 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 13 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 13 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 13 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 13 prepared tea 18/18
+[0m[0;92mEnthusiast 6 recipe 20/25: white tea leaf, dried berries, hibiscus[0m
+[0;92mEnthusiast 6 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 6 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 6 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 20/25
+[0m[0;92mEnthusiast 16 recipe 17/22: white tea leaf, peppermint oil[0m
+[0;92mEnthusiast 16 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 17/22
+[0m[0;92mEnthusiast 6 recipe 21/25: oolong, green tea leaf, peppermint oil, dried berries, spice[0m
+[0;92mEnthusiast 6 took oolong (2 remaining)
+[0m[0;92mEnthusiast 6 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 6 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 21/25
+[0m[0;92mEnthusiast 1 recipe 21/25: green tea leaf, puffed rice, dried berries, spice, peppermint oil[0m
+[0;92mEnthusiast 1 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 1 waiting for puffed rice
+[0m[0;92mEnthusiast 11 recipe 16/25: white tea leaf, chamomile[0m
+[0;92mEnthusiast 11 waiting for white tea leaf
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 1 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;92mEnthusiast 17 recipe 17/23: green tea leaf, puffed rice[0m
+[0;92mEnthusiast 17 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 17 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 17/23
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 11 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 11 waiting for chamomile
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 1 took spice (0 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 21/25
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 11 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 16/25
+[0m[0;92mEnthusiast 18 recipe 17/22: green tea leaf, oolong, dried berries, chamomile[0m
+[0;92mEnthusiast 18 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 18 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took oolong (1 remaining)
+[0m[0;92mEnthusiast 18 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 18 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 17/22
+[0m[0;92mEnthusiast 8 recipe 21/24: green tea leaf, white tea leaf, dried berries, peppermint oil, chamomile[0m
+[0;92mEnthusiast 8 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 8 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 8 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 4 recipe 21/22: green tea leaf, puffed rice, chamomile[0m
+[0;92mEnthusiast 4 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 4 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 21/22
+[0m[0;92mEnthusiast 8 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 8 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 21/24
+[0m[0;92mEnthusiast 4 recipe 22/22: green tea leaf, puffed rice, hibiscus, chamomile, dried berries[0m
+[0;92mEnthusiast 4 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 4 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 4 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 4 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 4 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 4 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 4 prepared tea 22/22
+[0m[0;92mEnthusiast 9 recipe 19/25: white tea leaf, green tea leaf, chamomile[0m
+[0;92mEnthusiast 9 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 9 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 19/25
+[0m[0;92mEnthusiast 4 is done!
+[0m[0;92mEnthusiast 13 is done!
+[0m[0;92mEnthusiast 6 recipe 22/25: green tea leaf, oolong, chamomile[0m
+[0;92mEnthusiast 6 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took oolong (0 remaining)
+[0m[0;92mEnthusiast 6 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 6 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 22/25
+[0m[0;92mEnthusiast 17 recipe 18/23: white tea leaf, oolong, chamomile[0m
+[0;92mEnthusiast 17 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 17 waiting for oolong
+[0m[0;92mEnthusiast 10 recipe 17/17: white tea leaf, oolong, peppermint oil, dried berries, puffed rice[0m
+[0;92mEnthusiast 10 took white tea leaf (2 remaining)
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 17 took oolong (9 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 18/23
+[0m[0;92mEnthusiast 10 took oolong (8 remaining)
+[0m[0;92mEnthusiast 10 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 10 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 12 is done!
+[0m[0;92mEnthusiast 10 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 10 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 10 prepared tea 17/17
+[0m[0;92mEnthusiast 10 is done!
+[0m[0;92mEnthusiast 9 recipe 20/25: green tea leaf, hibiscus[0m
+[0;92mEnthusiast 9 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 15 recipe 19/19: white tea leaf, green tea leaf, puffed rice, hibiscus, peppermint oil, spice[0m
+[0;92mEnthusiast 15 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 20/25
+[0m[0;92mEnthusiast 8 recipe 22/24: white tea leaf, chamomile, hibiscus, spice, peppermint oil[0m
+[0;92mEnthusiast 8 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 8 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 8 took spice (3 remaining)
+[0m[0;92mEnthusiast 8 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 8 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 22/24
+[0m[0;92mEnthusiast 15 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 15 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 15 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 15 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 15 took spice (2 remaining)
+[0m[0;92mEnthusiast 15 prepared tea 19/19
+[0m[0;92mEnthusiast 1 recipe 22/25: oolong, chamomile, peppermint oil[0m
+[0;92mEnthusiast 1 took oolong (7 remaining)
+[0m[0;92mEnthusiast 1 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 22/25
+[0m[0;92mEnthusiast 16 recipe 18/22: oolong, dried berries, spice[0m
+[0;92mEnthusiast 16 took oolong (6 remaining)
+[0m[0;92mEnthusiast 16 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 16 took spice (1 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 18/22
+[0m[0;92mEnthusiast 15 is done!
+[0m[0;92mEnthusiast 18 recipe 18/22: green tea leaf, oolong, chamomile[0m
+[0;92mEnthusiast 18 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 18 took oolong (5 remaining)
+[0m[0;92mEnthusiast 18 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 18/22
+[0m[0;92mEnthusiast 11 recipe 17/25: oolong, puffed rice, dried berries, peppermint oil[0m
+[0;92mEnthusiast 11 took oolong (4 remaining)
+[0m[0;92mEnthusiast 11 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 11 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 11 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 11 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 17/25
+[0m[0;92mEnthusiast 17 recipe 19/23: green tea leaf, white tea leaf, chamomile, dried berries, puffed rice, hibiscus[0m
+[0;92mEnthusiast 17 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 11 recipe 18/25: white tea leaf, oolong, puffed rice, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 11 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 17 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 11 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 11 took oolong (3 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 18/25
+[0m[0;92mEnthusiast 17 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 17 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 17 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 19/23
+[0m[0;92mEnthusiast 11 recipe 19/25: white tea leaf, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 11 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 19/25
+[0m[0;92mEnthusiast 1 recipe 23/25: oolong, dried berries, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 1 took oolong (2 remaining)
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 1 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 1 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 23/25
+[0m[0;92mEnthusiast 6 recipe 23/25: white tea leaf, spice, dried berries, peppermint oil[0m
+[0;92mEnthusiast 6 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 6 took spice (0 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 23/25
+[0m[0;92mEnthusiast 11 recipe 20/25: green tea leaf, white tea leaf, peppermint oil, dried berries, spice[0m
+[0;92mEnthusiast 11 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 11 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 11 waiting for peppermint oil
+[0m[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 11 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 11 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 recipe 21/25: oolong, hibiscus[0m
+[0;92mEnthusiast 9 took oolong (1 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 21/25
+[0m[0;92mEnthusiast 11 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 11 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 8 recipe 23/24: green tea leaf, spice, hibiscus, peppermint oil, chamomile[0m
+[0;92mEnthusiast 8 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 11 took spice (3 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 20/25
+[0m[0;92mEnthusiast 8 took spice (2 remaining)
+[0m[0;92mEnthusiast 8 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 8 waiting for chamomile
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 18 recipe 19/22: white tea leaf, green tea leaf, hibiscus[0m
+[0;92mEnthusiast 6 recipe 24/25: white tea leaf, dried berries, spice, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 8 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 23/24
+[0m[0;92mEnthusiast 18 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 18 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 18 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 19/22
+[0m[0;92mEnthusiast 6 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 6 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 6 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 24/25
+[0m[0;92mEnthusiast 17 recipe 20/23: white tea leaf, green tea leaf, puffed rice[0m
+[0;92mEnthusiast 17 waiting for white tea leaf
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 17 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 17 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 17 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 20/23
+[0m[0;92mEnthusiast 16 recipe 19/22: green tea leaf, spice, hibiscus, peppermint oil[0m
+[0;92mEnthusiast 16 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 16 took spice (0 remaining)
+[0m[0;92mEnthusiast 16 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 19/22
+[0m[0;92mEnthusiast 11 recipe 21/25: oolong, spice, hibiscus, dried berries[0m
+[0;92mEnthusiast 11 took oolong (0 remaining)
+[0m[0;92mEnthusiast 11 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 11 took spice (3 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 11 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 11 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 21/25
+[0m[0;92mEnthusiast 18 recipe 20/22: white tea leaf, green tea leaf, chamomile[0m
+[0;92mEnthusiast 18 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 18 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 18 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 18 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 20/22
+[0m[0;92mEnthusiast 16 recipe 20/22: white tea leaf, peppermint oil, chamomile, dried berries, puffed rice[0m
+[0;92mEnthusiast 16 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 16 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 16 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 16 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 16 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;92mEnthusiast 16 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 20/22
+[0m[0;92mEnthusiast 1 recipe 24/25: oolong, hibiscus, chamomile, dried berries, spice[0m
+[0;92mEnthusiast 1 waiting for oolong
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 1 took oolong (9 remaining)
+[0m[0;92mEnthusiast 1 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 1 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 1 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 1 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 1 took spice (2 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 24/25
+[0m[0;92mEnthusiast 17 recipe 21/23: oolong, hibiscus, chamomile, puffed rice[0m
+[0;92mEnthusiast 17 took oolong (8 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 17 took chamomile (1 remaining)
+[0m[0;92mEnthusiast 17 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 21/23
+[0m[0;92mEnthusiast 11 recipe 22/25: green tea leaf, white tea leaf, puffed rice, hibiscus[0m
+[0;92mEnthusiast 11 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 11 took white tea leaf (3 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 22/25
+[0m[0;92mEnthusiast 8 recipe 24/24: green tea leaf, peppermint oil[0m
+[0;92mEnthusiast 8 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 8 took peppermint oil (2 remaining)
+[0m[0;92mEnthusiast 8 prepared tea 24/24
+[0m[0;92mEnthusiast 1 recipe 25/25: white tea leaf, dried berries, hibiscus, puffed rice, peppermint oil[0m
+[0;92mEnthusiast 1 took white tea leaf (2 remaining)
+[0m[0;92mEnthusiast 1 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 1 waiting for hibiscus
+[0m[0;31mSupplier of hibiscus woke up to restock
+[0m[0;31mSupplier added 9 hibiscus pouches to the table (now 9)
+[0m[0;92mEnthusiast 1 took hibiscus (8 remaining)
+[0m[0;92mEnthusiast 1 took puffed rice (2 remaining)
+[0m[0;92mEnthusiast 1 took peppermint oil (1 remaining)
+[0m[0;92mEnthusiast 1 prepared tea 25/25
+[0m[0;92mEnthusiast 8 is done!
+[0m[0;92mEnthusiast 9 recipe 22/25: oolong, white tea leaf, hibiscus, chamomile, dried berries[0m
+[0;92mEnthusiast 9 took oolong (7 remaining)
+[0m[0;92mEnthusiast 9 took white tea leaf (1 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (7 remaining)
+[0m[0;92mEnthusiast 9 took chamomile (0 remaining)
+[0m[0;92mEnthusiast 9 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 22/25
+[0m[0;92mEnthusiast 6 recipe 25/25: oolong, white tea leaf, spice, hibiscus[0m
+[0;92mEnthusiast 6 took oolong (6 remaining)
+[0m[0;92mEnthusiast 6 took white tea leaf (0 remaining)
+[0m[0;92mEnthusiast 6 took spice (1 remaining)
+[0m[0;92mEnthusiast 6 took hibiscus (6 remaining)
+[0m[0;92mEnthusiast 6 prepared tea 25/25
+[0m[0;92mEnthusiast 1 is done!
+[0m[0;92mEnthusiast 6 is done!
+[0m[0;92mEnthusiast 17 recipe 22/23: green tea leaf, dried berries[0m
+[0;92mEnthusiast 17 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 17 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 17 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 22/23
+[0m[0;92mEnthusiast 18 recipe 21/22: oolong, dried berries, peppermint oil, puffed rice[0m
+[0;92mEnthusiast 18 took oolong (5 remaining)
+[0m[0;92mEnthusiast 18 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 18 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 18 took peppermint oil (0 remaining)
+[0m[0;92mEnthusiast 18 took puffed rice (1 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 21/22
+[0m[0;92mEnthusiast 18 recipe 22/22: green tea leaf, peppermint oil, dried berries, chamomile, hibiscus[0m
+[0;92mEnthusiast 18 took green tea leaf (1 remaining)
+[0m[0;92mEnthusiast 18 waiting for peppermint oil
+[0m[0;92mEnthusiast 16 recipe 21/22: oolong, chamomile, puffed rice[0m
+[0;31mSupplier of peppermint oil woke up to restock
+[0m[0;31mSupplier added 8 peppermint oil pouches to the table (now 8)
+[0m[0;92mEnthusiast 16 took oolong (4 remaining)
+[0m[0;92mEnthusiast 16 waiting for chamomile
+[0m[0;92mEnthusiast 18 took peppermint oil (7 remaining)
+[0m[0;92mEnthusiast 18 took dried berries (0 remaining)
+[0m[0;31mSupplier of chamomile woke up to restock
+[0m[0;31mSupplier added 6 chamomile pouches to the table (now 6)
+[0m[0;92mEnthusiast 16 took chamomile (5 remaining)
+[0m[0;92mEnthusiast 11 recipe 23/25: white tea leaf, puffed rice, chamomile, spice, hibiscus[0m
+[0;92mEnthusiast 11 waiting for white tea leaf
+[0m[0;92mEnthusiast 16 took puffed rice (0 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 21/22
+[0m[0;92mEnthusiast 18 took chamomile (4 remaining)
+[0m[0;92mEnthusiast 18 took hibiscus (5 remaining)
+[0m[0;92mEnthusiast 18 prepared tea 22/22
+[0m[0;31mSupplier of white tea leaf woke up to restock
+[0m[0;31mSupplier added 7 white tea leaf pouches to the table (now 7)
+[0m[0;92mEnthusiast 16 recipe 22/22: green tea leaf, dried berries, chamomile, spice[0m
+[0;92mEnthusiast 16 took green tea leaf (0 remaining)
+[0m[0;92mEnthusiast 16 waiting for dried berries
+[0m[0;92mEnthusiast 11 took white tea leaf (6 remaining)
+[0m[0;92mEnthusiast 11 waiting for puffed rice
+[0m[0;31mSupplier of puffed rice woke up to restock
+[0m[0;31mSupplier added 6 puffed rice pouches to the table (now 6)
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 16 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 16 took chamomile (3 remaining)
+[0m[0;92mEnthusiast 16 took spice (0 remaining)
+[0m[0;92mEnthusiast 16 prepared tea 22/22
+[0m[0;92mEnthusiast 11 took puffed rice (5 remaining)
+[0m[0;92mEnthusiast 11 took chamomile (2 remaining)
+[0m[0;92mEnthusiast 11 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 11 took spice (3 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (4 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 23/25
+[0m[0;92mEnthusiast 9 recipe 23/25: white tea leaf, oolong, hibiscus, spice[0m
+[0;92mEnthusiast 9 took white tea leaf (5 remaining)
+[0m[0;92mEnthusiast 9 took oolong (3 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (3 remaining)
+[0m[0;92mEnthusiast 9 took spice (2 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 23/25
+[0m[0;92mEnthusiast 17 recipe 23/23: oolong, dried berries, hibiscus, peppermint oil, spice[0m
+[0;92mEnthusiast 17 took oolong (2 remaining)
+[0m[0;92mEnthusiast 17 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 17 took hibiscus (2 remaining)
+[0m[0;92mEnthusiast 17 took peppermint oil (6 remaining)
+[0m[0;92mEnthusiast 17 took spice (1 remaining)
+[0m[0;92mEnthusiast 17 prepared tea 23/23
+[0m[0;92mEnthusiast 18 is done!
+[0m[0;92mEnthusiast 9 recipe 24/25: oolong, spice, peppermint oil, dried berries, hibiscus[0m
+[0;92mEnthusiast 9 took oolong (1 remaining)
+[0m[0;92mEnthusiast 9 took spice (0 remaining)
+[0m[0;92mEnthusiast 9 took peppermint oil (5 remaining)
+[0m[0;92mEnthusiast 9 waiting for dried berries
+[0m[0;31mSupplier of dried berries woke up to restock
+[0m[0;31mSupplier added 2 dried berries pouches to the table (now 2)
+[0m[0;92mEnthusiast 9 took dried berries (1 remaining)
+[0m[0;92mEnthusiast 9 took hibiscus (1 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 24/25
+[0m[0;92mEnthusiast 9 recipe 25/25: oolong, peppermint oil, spice, puffed rice[0m
+[0;92mEnthusiast 9 took oolong (0 remaining)
+[0m[0;92mEnthusiast 9 took peppermint oil (4 remaining)
+[0m[0;92mEnthusiast 9 waiting for spice
+[0m[0;31mSupplier of spice woke up to restock
+[0m[0;31mSupplier added 4 spice pouches to the table (now 4)
+[0m[0;92mEnthusiast 16 is done!
+[0m[0;92mEnthusiast 9 took spice (3 remaining)
+[0m[0;92mEnthusiast 9 took puffed rice (4 remaining)
+[0m[0;92mEnthusiast 9 prepared tea 25/25
+[0m[0;92mEnthusiast 17 is done!
+[0m[0;92mEnthusiast 11 recipe 24/25: white tea leaf, green tea leaf, peppermint oil, dried berries[0m
+[0;92mEnthusiast 11 took white tea leaf (4 remaining)
+[0m[0;92mEnthusiast 11 waiting for green tea leaf
+[0m[0;31mSupplier of green tea leaf woke up to restock
+[0m[0;31mSupplier added 3 green tea leaf pouches to the table (now 3)
+[0m[0;92mEnthusiast 11 took green tea leaf (2 remaining)
+[0m[0;92mEnthusiast 11 took peppermint oil (3 remaining)
+[0m[0;92mEnthusiast 11 took dried berries (0 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 24/25
+[0m[0;92mEnthusiast 9 is done!
+[0m[0;92mEnthusiast 11 recipe 25/25: oolong, hibiscus, puffed rice[0m
+[0;92mEnthusiast 11 waiting for oolong
+[0m[0;31mSupplier of oolong woke up to restock
+[0m[0;31mSupplier added 10 oolong pouches to the table (now 10)
+[0m[0;92mEnthusiast 11 took oolong (9 remaining)
+[0m[0;92mEnthusiast 11 took hibiscus (0 remaining)
+[0m[0;92mEnthusiast 11 took puffed rice (3 remaining)
+[0m[0;92mEnthusiast 11 prepared tea 25/25
+[0m[0;92mEnthusiast 11 is done!
+[0m
+All enthusiasts are done!
